@@ -91,6 +91,7 @@ def audit_config_from_yaml(path: Path) -> AuditConfig:
         test_size=float(modeling_cfg.get("test_size", 0.2)),
         random_state=int(modeling_cfg.get("random_seed", 42)),
         min_group_n=int(modeling_cfg.get("min_group_n", 50)),
+        rule_markers=modeling_cfg.get("rule_markers"),
         task_name=data.get("task_name", path.stem),
         organism_group=data.get("organism_group"),
         antibiotic=data.get("antibiotic"),

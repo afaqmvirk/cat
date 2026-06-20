@@ -53,7 +53,7 @@ Metadata are used for auditing and stress testing, not as model predictors.
 | low | small_group_extreme_metric | country=Netherlands has F1=1.000 on n=55. |
 
 ## Interpretation
-The model achieved strong random-split performance and remained robust across available SNP clusters, but source-held-out and isolation-type-held-out evaluations revealed weaker classification performance in some surveillance contexts. This suggests that aggregate random-split metrics are insufficient for judging AMR model reliability.
+The logistic regression model achieved strong random-split performance (F1=0.908, AUROC=0.975). SNP-cluster-aware performance remained close to the random split (F1=0.905), with no evidence of model collapse across available clusters. The largest surveillance-aware F1 drops occurred in isolation-type-holdout, country-holdout, source-bucket-holdout, indicating that aggregate random-split metrics do not fully capture reliability across metadata contexts.
 
 ## Limitations
 - This is an observational audit of public surveillance data, not a clinical validation study.

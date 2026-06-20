@@ -1,0 +1,10 @@
+audit,model,comparison_level,n_test,f1,auroc,precision,recall,notes
+random_split,rule_based,overall,1917.0,0.96,0.9754055635139088,0.9664429530201343,0.9536423841059603,standard stratified random train-test split
+random_split,logistic_regression,overall,1917.0,0.9568106312292359,0.9870868427171067,0.96,0.9536423841059603,standard stratified random train-test split
+random_split,random_forest,overall,1917.0,0.9530201342281879,0.987934344835862,0.9659863945578231,0.9403973509933775,standard stratified random train-test split
+snp_cluster_aware_split,logistic_regression,overall_cluster_subset,2336.0,0.7857142857142857,0.9620996696826081,0.8461538461538461,0.7333333333333333,cluster leakage=0; coverage=0.9689000208724692
+snp_cluster_aware_split,random_forest,overall_cluster_subset,2336.0,0.8148148148148148,0.964684762315094,0.9166666666666666,0.7333333333333333,cluster leakage=0; coverage=0.9689000208724692
+location_holdout,logistic_regression,median_across_heldout_groups,336.0,0.9844155844155844,1.0,1.0,1.0,lowest F1 group=USA; lowest F1=0.714
+country_holdout,logistic_regression,median_across_heldout_groups,4718.0,0.5507637208500104,0.9063450025731046,0.5739877658025051,0.7993028008174059,lowest F1 group=USA; lowest F1=0.253
+source_bucket_holdout,logistic_regression,median_across_heldout_groups,303.0,0.8390243902439025,0.9929036057354641,0.7246376811594203,1.0,lowest F1 group=fecal_cecal_rectal; lowest F1=0.667
+isolation_type_holdout,logistic_regression,median_across_heldout_groups,4791.0,0.7622977744928965,0.9733276959004609,0.8122048997772828,0.7990527740189446,lowest F1 group=environmental/other; lowest F1=0.744

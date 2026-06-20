@@ -3,6 +3,9 @@ organism_group: "E.coli and Shigella"
 antibiotic: "ciprofloxacin"
 
 input:
+  raw_isolates: "data/raw/isolates.tsv"
+  raw_asts: "data/raw/asts.tsv"
+  merged: "data/processed/ecoli_ciprofloxacin/merged.csv"
   ml_ready: "data/processed/ecoli_ciprofloxacin/ml_ready.csv"
 
 columns:
@@ -17,6 +20,11 @@ modeling:
   test_size: 0.2
   random_seed: 42
   min_group_n: 50
+  rule_markers:
+    - "gyrA"
+    - "parC"
+    - "qnr"
+    - "aac(6')-Ib-cr"
 
 outputs:
   report_dir: "reports/ecoli_ciprofloxacin"

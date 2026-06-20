@@ -1,0 +1,34 @@
+task_name: ecoli_ceftriaxone
+organism_group: "E.coli and Shigella"
+antibiotic: "ceftriaxone"
+
+input:
+  raw_isolates: "data/raw/isolates_ecoli_ceftriaxone.tsv"
+  raw_asts: "data/raw/asts_ecoli_ceftriaxone.tsv"
+  merged: "data/processed/ecoli_ceftriaxone/merged.csv"
+  ml_ready: "data/processed/ecoli_ceftriaxone/ml_ready.csv"
+
+columns:
+  target: "ceftriaxone_resistant"
+  location: "Location"
+  source: "Isolation source"
+  isolation_type: "Isolation type"
+  snp_cluster: "snp_cluster"
+
+modeling:
+  feature_prefix: "amr__"
+  test_size: 0.2
+  random_seed: 42
+  min_group_n: 50
+  rule_markers:
+    - "blaCTX-M"
+    - "blaCMY"
+    - "blaDHA"
+    - "blaSHV"
+    - "blaTEM"
+    - "blaOXA"
+    - "blaNDM"
+    - "blaKPC"
+
+outputs:
+  report_dir: "reports/ecoli_ceftriaxone"

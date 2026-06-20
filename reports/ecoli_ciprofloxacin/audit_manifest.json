@@ -10,6 +10,12 @@
   "n_rows": 8008,
   "n_features": 759,
   "random_seed": 42,
+  "rule_markers": [
+    "gyrA",
+    "parC",
+    "qnr",
+    "aac(6')-Ib-cr"
+  ],
   "tables_written": [
     "audit_warnings.csv",
     "baseline_random_split_metrics.csv",

@@ -1,0 +1,15 @@
+metric,value
+task_name,salmonella_ciprofloxacin
+organism_group,Salmonella enterica
+antibiotic,ciprofloxacin
+total_isolates,9582
+susceptible,8827
+resistant,755
+resistance_rate,0.07879357127948236
+amr_genotype_features,148
+locations,139
+sources,180
+source_buckets,11
+isolation_types,2
+snp_clusters,888
+snp_cluster_coverage,0.9689000208724692

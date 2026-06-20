@@ -15,8 +15,10 @@ Metadata columns are retained for representation, subgroup, and held-out audits,
 ## Scripts
 
 ```bash
+python auditor/scripts/prepare_task_data.py --config configs/ecoli_ceftriaxone.yaml
 python auditor/scripts/run_ecoli_cipro_audit.py
 python auditor/scripts/run_one_task.py --config configs/ecoli_ciprofloxacin.yaml
+python auditor/scripts/run_one_task.py --config configs/ecoli_ceftriaxone.yaml
 python auditor/scripts/run_all_tasks.py
 ```
 

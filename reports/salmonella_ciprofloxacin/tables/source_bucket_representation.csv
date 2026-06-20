@@ -1,0 +1,12 @@
+group,n,resistant,susceptible,resistance_rate
+poultry_food,7941,704,7237,0.08865382193678378
+pork_food,818,11,807,0.013447432762836185
+beef_food,487,4,483,0.008213552361396304
+missing,119,6,113,0.05042016806722689
+other,109,18,91,0.1651376146788991
+fecal_cecal_rectal,87,5,82,0.05747126436781609
+blood_or_sepsis,12,6,6,0.5
+urine,5,0,5,0.0
+wastewater_environment,2,0,2,0.0
+other_clinical,1,0,1,0.0
+other_food,1,1,0,1.0

@@ -1,0 +1,8 @@
+severity,flag,detail
+medium,metadata_missingness_gt_30pct,snp_cluster missingness is 56.0%.
+medium,snp_cluster_coverage_lt_80pct,SNP cluster coverage is 44.0%.
+high,held_out_f1_drop_gt_0_15,country_holdout F1=0.735; random F1=0.931; drop=0.196.
+high,held_out_f1_drop_gt_0_15,isolation_type_holdout F1=0.770; random F1=0.931; drop=0.161.
+low,small_group_extreme_metric,Location=USA:IA has F1=1.000 on n=55.
+low,small_group_extreme_metric,source_bucket=blood_or_sepsis has F1=1.000 on n=53.
+low,small_group_extreme_metric,source_bucket=pork_food has F1=1.000 on n=96.

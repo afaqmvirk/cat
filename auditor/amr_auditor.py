@@ -54,6 +54,7 @@ class AuditConfig:
     test_size: float = 0.20
     random_state: int = 42
     min_group_n: int = 50
+    rule_markers: Optional[list[str]] = None
     task_name: str = "amr_task"
     organism_group: Optional[str] = None
     antibiotic: Optional[str] = None
@@ -286,7 +287,7 @@ def random_split_audit(df: pd.DataFrame, cfg: AuditConfig, feature_cols: list[st
     predictions = []
     coefficients = pd.DataFrame()
 
-    rule_pred, rule_prob = predict_rule_based(X_test)
+    rule_pred, rule_prob = predict_rule_based(X_test, markers=cfg.rule_markers)
     rule_metrics = metric_dict(y_test, rule_pred, rule_prob)
     rule_metrics.update({"model": "rule_based", "split_type": "random_stratified"})
     rows.append(rule_metrics)
@@ -604,6 +605,7 @@ def plot_summary_metric(summary: pd.DataFrame, metric: str, path: Path) -> None:
 
 def write_report(path: Path, cfg: AuditConfig, dataset: pd.DataFrame, summary: pd.DataFrame, warnings_df: pd.DataFrame) -> None:
     report_summary = summary[["audit", "model", "comparison_level", "n_test", "f1", "auroc", "precision", "recall", "notes"]] if not summary.empty else summary
+    interpretation = build_interpretation(summary)
     lines = [
         "# AMR Bias Auditor Report",
         "",
@@ -627,7 +629,7 @@ def write_report(path: Path, cfg: AuditConfig, dataset: pd.DataFrame, summary: p
         markdown_table(warnings_df),
         "",
         "## Interpretation",
-        "The model achieved strong random-split performance and remained robust across available SNP clusters, but source-held-out and isolation-type-held-out evaluations revealed weaker classification performance in some surveillance contexts. This suggests that aggregate random-split metrics are insufficient for judging AMR model reliability.",
+        interpretation,
         "",
         "## Limitations",
         "- This is an observational audit of public surveillance data, not a clinical validation study.",
@@ -636,6 +638,41 @@ def write_report(path: Path, cfg: AuditConfig, dataset: pd.DataFrame, summary: p
         "- Source buckets are rule-based and should be reviewed for each dataset.",
     ]
     path.write_text("\n".join(lines), encoding="utf-8")
+
+
+def build_interpretation(summary: pd.DataFrame) -> str:
+    if summary.empty:
+        return "No model summary rows were generated, so interpretation is limited to dataset representation and warning tables."
+
+    baseline = summary[(summary["audit"] == "random_split") & (summary["model"] == "logistic_regression")]
+    baseline_f1 = baseline.iloc[0]["f1"] if not baseline.empty else np.nan
+    baseline_auc = baseline.iloc[0]["auroc"] if not baseline.empty else np.nan
+
+    parts = []
+    if pd.notna(baseline_f1) and pd.notna(baseline_auc):
+        parts.append(f"The logistic regression model achieved strong random-split performance (F1={baseline_f1:.3f}, AUROC={baseline_auc:.3f}).")
+
+    cluster = summary[(summary["audit"] == "snp_cluster_aware_split") & (summary["model"] == "logistic_regression")]
+    if not cluster.empty and pd.notna(cluster.iloc[0].get("f1")) and pd.notna(baseline_f1):
+        cluster_f1 = cluster.iloc[0]["f1"]
+        drop = baseline_f1 - cluster_f1
+        if drop <= 0.05:
+            parts.append(f"SNP-cluster-aware performance remained close to the random split (F1={cluster_f1:.3f}), with no evidence of model collapse across available clusters.")
+        else:
+            parts.append(f"SNP-cluster-aware performance was lower than the random split (F1={cluster_f1:.3f}; drop={drop:.3f}), so cluster metadata should be interpreted carefully.")
+
+    holdouts = summary[(summary["model"] == "logistic_regression") & summary["audit"].astype(str).str.endswith("_holdout")].copy()
+    if not holdouts.empty and pd.notna(baseline_f1):
+        holdouts["f1_drop"] = baseline_f1 - pd.to_numeric(holdouts["f1"], errors="coerce")
+        dropped = holdouts.dropna(subset=["f1_drop"]).sort_values("f1_drop", ascending=False)
+        important = dropped[dropped["f1_drop"] > 0.05]
+        if not important.empty:
+            audits = ", ".join(row["audit"].replace("_", "-") for _, row in important.head(3).iterrows())
+            parts.append(f"The largest surveillance-aware F1 drops occurred in {audits}, indicating that aggregate random-split metrics do not fully capture reliability across metadata contexts.")
+        else:
+            parts.append("Held-out metadata audits were broadly similar to random-split performance at the default thresholds.")
+
+    return " ".join(parts) if parts else "Interpretation should be based on the generated summary and warning tables."
 
 
 def run_audit(cfg: AuditConfig) -> None:
@@ -696,6 +733,7 @@ def run_audit(cfg: AuditConfig) -> None:
         "n_rows": int(len(df)),
         "n_features": int(len(feature_cols)),
         "random_seed": cfg.random_state,
+        "rule_markers": cfg.rule_markers,
         "tables_written": sorted(path.name for path in paths["tables"].glob("*.csv")),
         "figures_written": sorted(path.name for path in paths["figures"].glob("*.png")),
     }
@@ -717,6 +755,7 @@ def parse_args(argv: Optional[Sequence[str]] = None) -> AuditConfig:
     parser.add_argument("--test-size", type=float, default=0.20)
     parser.add_argument("--random-state", type=int, default=42)
     parser.add_argument("--min-group-n", type=int, default=50)
+    parser.add_argument("--rule-markers", nargs="*", default=None, help="Optional marker substrings for the rule baseline.")
     args = parser.parse_args(argv)
     return AuditConfig(
         input_path=Path(args.input),
@@ -731,6 +770,7 @@ def parse_args(argv: Optional[Sequence[str]] = None) -> AuditConfig:
         test_size=args.test_size,
         random_state=args.random_state,
         min_group_n=args.min_group_n,
+        rule_markers=args.rule_markers,
     )
 
 

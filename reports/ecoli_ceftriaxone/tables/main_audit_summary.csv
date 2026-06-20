@@ -1,0 +1,10 @@
+audit,model,comparison_level,n_test,f1,auroc,precision,recall,notes
+random_split,rule_based,overall,1450.0,0.6525871172122492,0.848185441577512,0.4889240506329114,0.9809523809523809,standard stratified random train-test split
+random_split,logistic_regression,overall,1450.0,0.9310872894333844,0.9843675267463814,0.8994082840236687,0.9650793650793651,standard stratified random train-test split
+random_split,random_forest,overall,1450.0,0.850480109739369,0.9696664568911265,0.748792270531401,0.9841269841269841,standard stratified random train-test split
+snp_cluster_aware_split,logistic_regression,overall_cluster_subset,632.0,0.9141274238227147,0.9724132775119617,0.8918918918918919,0.9375,cluster leakage=0; coverage=0.44018214433558717
+snp_cluster_aware_split,random_forest,overall_cluster_subset,632.0,0.8548387096774194,0.9556045653907497,0.8112244897959183,0.9034090909090909,cluster leakage=0; coverage=0.44018214433558717
+location_holdout,logistic_regression,median_across_heldout_groups,208.0,0.9913017169654338,0.9999999999999999,0.9915481344052772,1.0,lowest F1 group=Pakistan; lowest F1=0.133
+country_holdout,logistic_regression,median_across_heldout_groups,687.0,0.735133020344288,0.7974649933270392,0.7456033123028392,0.7475034079757734,lowest F1 group=Pakistan; lowest F1=0.133
+source_bucket_holdout,logistic_regression,median_across_heldout_groups,250.0,0.9583333333333334,0.9812443203642462,0.9545454545454546,0.9615384615384616,lowest F1 group=other; lowest F1=0.541
+isolation_type_holdout,logistic_regression,median_across_heldout_groups,3623.5,0.7699472173823921,0.9492629147286233,0.8165286404416838,0.7600760240137598,lowest F1 group=clinical; lowest F1=0.699

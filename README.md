@@ -2,7 +2,10 @@
 
 AMR Bias Auditor is a reproducible workflow for training genotype-based antimicrobial resistance models and auditing whether their performance remains stable across surveillance contexts.
 
-The included case study uses `E.coli and Shigella` isolates, ciprofloxacin susceptibility, the binary target `ciprofloxacin_resistant`, and AMR genotype features prefixed with `amr__`.
+The included case studies use `E.coli and Shigella` isolates with AMR genotype features prefixed with `amr__`:
+
+- ciprofloxacin, target `ciprofloxacin_resistant`
+- ceftriaxone, target `ceftriaxone_resistant`
 
 ## What the Auditor Does
 
@@ -38,6 +41,15 @@ pip install -r requirements.txt
 
 ## Run the E. coli/Ciprofloxacin Case Study
 
+Prepare processed files from raw TSV files when needed:
+
+```bash
+python auditor/scripts/prepare_task_data.py --config configs/ecoli_ciprofloxacin.yaml
+python auditor/scripts/prepare_task_data.py --config configs/ecoli_ceftriaxone.yaml
+```
+
+Run one configured task:
+
 ```bash
 python auditor/scripts/run_ecoli_cipro_audit.py
 ```
@@ -46,6 +58,12 @@ Equivalent config-driven command:
 
 ```bash
 python auditor/scripts/run_one_task.py --config configs/ecoli_ciprofloxacin.yaml
+```
+
+Run ceftriaxone:
+
+```bash
+python auditor/scripts/run_one_task.py --config configs/ecoli_ceftriaxone.yaml
 ```
 
 Run every task config:
@@ -85,8 +103,9 @@ Key figures include class balance, top locations, source-bucket distribution, ra
 
 ## Add a New Task
 
-Create a new YAML file in `configs/` with the same structure as `configs/ecoli_ciprofloxacin.yaml`, pointing to a task-specific ML-ready CSV, target column, metadata columns, feature prefix, and report directory. Then run:
+Create a new YAML file in `configs/` with the same structure as `configs/ecoli_ciprofloxacin.yaml`, pointing to task-specific raw TSV files, processed output paths, target column, metadata columns, feature prefix, optional rule-baseline markers, and report directory. Then run:
 
 ```bash
+python auditor/scripts/prepare_task_data.py --config configs/your_task.yaml
 python auditor/scripts/run_one_task.py --config configs/your_task.yaml
 ```

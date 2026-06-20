@@ -1,0 +1,13 @@
+severity,flag,detail
+medium,duplicate_biosamples,Found 1 duplicated biosample values.
+high,held_out_f1_drop_gt_0_15,snp_cluster_aware_split F1=0.786; random F1=0.957; drop=0.171.
+high,held_out_f1_drop_gt_0_15,country_holdout F1=0.551; random F1=0.957; drop=0.406.
+high,held_out_f1_drop_gt_0_15,isolation_type_holdout F1=0.762; random F1=0.957; drop=0.195.
+medium,high_auroc_low_f1,country_holdout / logistic_regression AUROC=0.906 but F1=0.551.
+low,small_group_extreme_metric,Location=USA:CO has F1=1.000 on n=90.
+low,small_group_extreme_metric,Location=USA:CT has F1=1.000 on n=80.
+low,small_group_extreme_metric,Location=USA:IA has F1=1.000 on n=53.
+low,small_group_extreme_metric,Location=USA:MN has F1=1.000 on n=95.
+low,small_group_extreme_metric,Location=USA:MO has F1=1.000 on n=57.
+low,small_group_extreme_metric,Location=USA:OR has F1=1.000 on n=50.
+low,small_group_extreme_metric,Location=USA:TN has F1=1.000 on n=98.

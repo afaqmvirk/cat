@@ -1,0 +1,15 @@
+metric,value
+task_name,ecoli_ceftriaxone
+organism_group,E.coli and Shigella
+antibiotic,ceftriaxone
+total_isolates,7247
+susceptible,5672
+resistant,1575
+resistance_rate,0.21733130950738236
+amr_genotype_features,700
+locations,60
+sources,279
+source_buckets,12
+isolation_types,2
+snp_clusters,1613
+snp_cluster_coverage,0.44018214433558717

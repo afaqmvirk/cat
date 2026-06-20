@@ -1,0 +1,3 @@
+n,n_resistant,n_susceptible,resistance_rate,accuracy,precision,recall,f1,auroc,tn,fp,fn,tp,model,split_type,held_out_col,held_out_group,n_train,n_test,test_resistance_rate
+3290,1061,2229,0.32249240121580547,0.8376899696048632,0.8695652173913043,0.58435438265787,0.6989853438556933,0.9147878893972817,2136,93,441,620,logistic_regression,Isolation type_held_out,Isolation type,clinical,3957,3290,0.32249240121580547
+3957,514,3443,0.1298963861511246,0.9540055597675007,0.7634920634920634,0.9357976653696498,0.8409090909090909,0.9837379400599648,3294,149,33,481,logistic_regression,Isolation type_held_out,Isolation type,environmental/other,3290,3957,0.1298963861511246
