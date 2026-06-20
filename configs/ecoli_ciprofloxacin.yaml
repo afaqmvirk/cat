@@ -1,0 +1,22 @@
+task_name: ecoli_ciprofloxacin
+organism_group: "E.coli and Shigella"
+antibiotic: "ciprofloxacin"
+
+input:
+  ml_ready: "data/processed/ecoli_ciprofloxacin/ml_ready.csv"
+
+columns:
+  target: "ciprofloxacin_resistant"
+  location: "Location"
+  source: "Isolation source"
+  isolation_type: "Isolation type"
+  snp_cluster: "snp_cluster"
+
+modeling:
+  feature_prefix: "amr__"
+  test_size: 0.2
+  random_seed: 42
+  min_group_n: 50
+
+outputs:
+  report_dir: "reports/ecoli_ciprofloxacin"

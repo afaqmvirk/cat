@@ -1,0 +1,42 @@
+{
+  "task_name": "ecoli_ciprofloxacin",
+  "organism_group": "E.coli and Shigella",
+  "antibiotic": "ciprofloxacin",
+  "config_path": "C:\\Users\\afaqv\\Code\\cat\\configs\\ecoli_ciprofloxacin.yaml",
+  "input_path": "C:\\Users\\afaqv\\Code\\cat\\data\\processed\\ecoli_ciprofloxacin\\ml_ready.csv",
+  "output_dir": "C:\\Users\\afaqv\\Code\\cat\\reports\\ecoli_ciprofloxacin",
+  "target_col": "ciprofloxacin_resistant",
+  "feature_prefix": "amr__",
+  "n_rows": 8008,
+  "n_features": 759,
+  "random_seed": 42,
+  "tables_written": [
+    "audit_warnings.csv",
+    "baseline_random_split_metrics.csv",
+    "country_holdout_results.csv",
+    "dataset_summary.csv",
+    "duplicate_biosamples.csv",
+    "isolation_type_holdout_results.csv",
+    "isolation_type_representation.csv",
+    "location_holdout_results.csv",
+    "location_representation.csv",
+    "logistic_coefficients.csv",
+    "main_audit_summary.csv",
+    "metadata_missingness.csv",
+    "random_split_predictions.csv",
+    "snp_cluster_representation.csv",
+    "snp_cluster_split_results.csv",
+    "source_bucket_holdout_results.csv",
+    "source_bucket_representation.csv",
+    "subgroup_performance.csv"
+  ],
+  "figures_written": [
+    "class_balance.png",
+    "random_vs_audit_auroc.png",
+    "random_vs_audit_f1.png",
+    "source_bucket_distribution.png",
+    "subgroup_f1_scores.png",
+    "top_locations.png",
+    "top_logistic_coefficients.png"
+  ]
+}

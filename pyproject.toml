@@ -1,7 +1,13 @@
 [project]
 name = "cat"
 version = "0.1.0"
-description = "Add your description here"
+description = "Config-driven AMR Bias Auditor for surveillance-aware model evaluation"
 readme = "README.md"
-requires-python = ">=3.14"
-dependencies = []
+requires-python = ">=3.10"
+dependencies = [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "PyYAML",
+    "scikit-learn",
+]

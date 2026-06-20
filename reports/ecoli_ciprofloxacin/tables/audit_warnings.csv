@@ -1,0 +1,8 @@
+severity,flag,detail
+medium,metadata_missingness_gt_30pct,snp_cluster missingness is 57.0%.
+medium,snp_cluster_coverage_lt_80pct,SNP cluster coverage is 43.0%.
+high,held_out_f1_drop_gt_0_15,isolation_type_holdout F1=0.631; random F1=0.908; drop=0.277.
+medium,high_auroc_low_f1,isolation_type_holdout / logistic_regression AUROC=0.907 but F1=0.631.
+low,small_group_extreme_metric,Location=USA:IA has F1=0.000 on n=59.
+low,small_group_extreme_metric,Location=Netherlands has F1=1.000 on n=55.
+low,small_group_extreme_metric,country=Netherlands has F1=1.000 on n=55.

@@ -1,0 +1,58 @@
+\begin{thebibliography}{1}
+
+\bibitem{murray2022global}
+{Antimicrobial Resistance Collaborators}.
+\newblock Global burden of bacterial antimicrobial resistance in 2019: a
+  systematic analysis.
+\newblock {\em The Lancet}, 399(10325):629--655, 2022.
+
+\bibitem{davis2016patric}
+James~J Davis, Sebastien Boisvert, Thomas Brettin, Robert~W Kenyon, Chunhong
+  Mao, Robert Olson, Ross Overbeek, Jerry Santerre, Maulik Shukla, Alice~R
+  Wattam, Rebecca Will, Fangfang Xia, and Rick Stevens.
+\newblock Antimicrobial resistance prediction in patric and rast.
+\newblock {\em Scientific Reports}, 6:27930, 2016.
+
+\bibitem{ren2022prediction}
+Yifei Ren, Tarun Chakraborty, Swapnil Doijad, Linda Falgenhauer, Jannik
+  Falgenhauer, Alexander Goesmann, Torsten Hain, Can Imirzalioglu, and
+  Anne-Christin Hauschild.
+\newblock Prediction of antimicrobial resistance based on whole-genome
+  sequencing and machine learning.
+\newblock {\em Bioinformatics}, 38(2):325--334, 2022.
+
+\bibitem{feldgarden2021amrfinderplus}
+Michael Feldgarden, Vyacheslav Brover, Narjol Gonzalez-Escalona, Jonathan~G
+  Frye, Janell Haendiges, Daniel~H Haft, Maria Hoffmann, James~B Pettengill,
+  Arjun~B Prasad, Glenn~E Tillman, George~H Tyson, and William Klimke.
+\newblock Amrfinderplus and the reference gene catalog facilitate examination
+  of the genomic links among antimicrobial resistance, stress response, and
+  virulence.
+\newblock {\em Scientific Reports}, 11:12728, 2021.
+
+\bibitem{yu2025biased}
+Yan Yu, Nicole~E Wheeler, and Lars Barquist.
+\newblock Biased sampling driven by bacterial population structure confounds
+  machine learning prediction of antimicrobial resistance.
+\newblock {\em PLOS Biology}, 23(12):e3003539, 2025.
+
+\bibitem{rempel2011surveillance}
+Orvie Rempel, Johann~DD Pitout, and Kevin~B Laupland.
+\newblock Antimicrobial resistance surveillance systems: are potential biases
+  taken into account?
+\newblock {\em Canadian Journal of Infectious Diseases and Medical
+  Microbiology}, 22(4):e24--e28, 2011.
+
+\bibitem{ncbi_pathogens}
+{National Center for Biotechnology Information}.
+\newblock {NCBI Pathogen Detection and National Database of Antibiotic
+  Resistant Organisms}, 2026.
+\newblock Available from: \url{https://www.ncbi.nlm.nih.gov/pathogens/}.
+
+\bibitem{bvbrc_amr}
+{Bacterial and Viral Bioinformatics Resource Center}.
+\newblock {Bacterial and Viral Bioinformatics Resource Center Antimicrobial
+  Resistance Data}, 2026.
+\newblock Available from:
+  \url{https://www.bv-brc.org/docs/data_protocols/antimicrobial_resistance.html}.
+\end{thebibliography}

@@ -1,0 +1,10 @@
+audit,model,comparison_level,n_test,f1,auroc,precision,recall,notes
+random_split,rule_based,overall,1602.0,0.8304597701149425,0.943104850331453,0.7261306532663316,0.9697986577181208,standard stratified random train-test split
+random_split,logistic_regression,overall,1602.0,0.9079365079365079,0.974993051838432,0.8614457831325302,0.959731543624161,standard stratified random train-test split
+random_split,random_forest,overall,1602.0,0.8966613672496025,0.9813004385061969,0.851963746223565,0.9463087248322147,standard stratified random train-test split
+snp_cluster_aware_split,logistic_regression,overall_cluster_subset,679.0,0.9047619047619048,0.966234448503952,0.8735632183908046,0.9382716049382716,cluster leakage=0; coverage=0.43006993006993005
+snp_cluster_aware_split,random_forest,overall_cluster_subset,679.0,0.8895522388059701,0.9793084509396567,0.861271676300578,0.9197530864197531,cluster leakage=0; coverage=0.43006993006993005
+location_holdout,logistic_regression,median_across_heldout_groups,202.0,0.8910162829870859,0.9828965380675219,0.9560044714148834,0.9213675213675214,lowest F1 group=Canada:Alberta; lowest F1=0.000
+country_holdout,logistic_regression,median_across_heldout_groups,338.0,0.8194444444444444,0.9404611718530979,0.7482128673550437,0.7195121951219512,lowest F1 group=Canada; lowest F1=0.364
+source_bucket_holdout,logistic_regression,median_across_heldout_groups,397.0,0.8558951965065502,0.955654761904762,0.8033216783216783,0.9023809523809524,lowest F1 group=other; lowest F1=0.476
+isolation_type_holdout,logistic_regression,median_across_heldout_groups,4004.0,0.630795739348371,0.9071637872788642,0.8259223844963884,0.6295760692336636,lowest F1 group=environmental/other; lowest F1=0.434

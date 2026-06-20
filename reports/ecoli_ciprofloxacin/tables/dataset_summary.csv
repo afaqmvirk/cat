@@ -1,0 +1,15 @@
+metric,value
+task_name,ecoli_ciprofloxacin
+organism_group,E.coli and Shigella
+antibiotic,ciprofloxacin
+total_isolates,8008
+susceptible,6519
+resistant,1489
+resistance_rate,0.18593906093906093
+amr_genotype_features,759
+locations,70
+sources,311
+source_buckets,12
+isolation_types,2
+snp_clusters,1741
+snp_cluster_coverage,0.43006993006993005
