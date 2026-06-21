@@ -14,9 +14,9 @@ James~J Davis, Sebastien Boisvert, Thomas Brettin, Robert~W Kenyon, Chunhong
 \newblock {\em Scientific Reports}, 6:27930, 2016.
 
 \bibitem{ren2022prediction}
-Yifei Ren, Tarun Chakraborty, Swapnil Doijad, Linda Falgenhauer, Jannik
-  Falgenhauer, Alexander Goesmann, Torsten Hain, Can Imirzalioglu, and
-  Anne-Christin Hauschild.
+Yunxiao Ren, Trinad Chakraborty, Swapnil Doijad, Linda Falgenhauer, Jane
+  Falgenhauer, Alexander Goesmann, Anne-Christin Hauschild, Oliver Schwengers,
+  and Dominik Heider.
 \newblock Prediction of antimicrobial resistance based on whole-genome
   sequencing and machine learning.
 \newblock {\em Bioinformatics}, 38(2):325--334, 2022.
@@ -36,13 +36,13 @@ Mattia Prosperi, Simone Marini, Christina Boucher, and Jiang Bian.
   from real-world genotyping data under explicit causal assumptions, 2021.
 
 \bibitem{yu2025biased}
-Yan Yu, Nicole~E Wheeler, and Lars Barquist.
+Yanying Yu, Nicole~E Wheeler, and Lars Barquist.
 \newblock Biased sampling driven by bacterial population structure confounds
   machine learning prediction of antimicrobial resistance.
 \newblock {\em PLOS Biology}, 23(12):e3003539, 2025.
 
 \bibitem{rempel2011surveillance}
-Orvie Rempel, Johann~DD Pitout, and Kevin~B Laupland.
+Olivia Rempel, Johann~DD Pitout, and Kevin~B Laupland.
 \newblock Antimicrobial resistance surveillance systems: are potential biases
   taken into account?
 \newblock {\em Canadian Journal of Infectious Diseases and Medical
