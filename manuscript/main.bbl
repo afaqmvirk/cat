@@ -52,13 +52,15 @@ Olivia Rempel, Johann~DD Pitout, and Kevin~B Laupland.
 {National Center for Biotechnology Information}.
 \newblock {NCBI Pathogen Detection and National Database of Antibiotic
   Resistant Organisms}, 2026.
-\newblock Available from: \url{https://www.ncbi.nlm.nih.gov/pathogens/}.
+\newblock Available from: \url{https://www.ncbi.nlm.nih.gov/pathogens/};
+  accessed June 2, 2026.
 
 \bibitem{bvbrc_amr}
 {Bacterial and Viral Bioinformatics Resource Center}.
 \newblock {Bacterial and Viral Bioinformatics Resource Center Antimicrobial
   Resistance Data}, 2026.
 \newblock Available from:
-  \url{https://www.bv-brc.org/docs/data_protocols/antimicrobial_resistance.html}.
+  \url{https://www.bv-brc.org/docs/data_protocols/antimicrobial_resistance.html};
+  accessed June 2, 2026.
 
 \end{thebibliography}
