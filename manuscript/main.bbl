@@ -30,6 +30,11 @@ Michael Feldgarden, Vyacheslav Brover, Narjol Gonzalez-Escalona, Jonathan~G
   virulence.
 \newblock {\em Scientific Reports}, 11:12728, 2021.
 
+\bibitem{prosperi2022bias}
+Mattia Prosperi, Simone Marini, Christina Boucher, and Jiang Bian.
+\newblock Assessing putative bias in prediction of anti-microbial resistance
+  from real-world genotyping data under explicit causal assumptions, 2021.
+
 \bibitem{yu2025biased}
 Yan Yu, Nicole~E Wheeler, and Lars Barquist.
 \newblock Biased sampling driven by bacterial population structure confounds
@@ -55,4 +60,5 @@ Orvie Rempel, Johann~DD Pitout, and Kevin~B Laupland.
   Resistance Data}, 2026.
 \newblock Available from:
   \url{https://www.bv-brc.org/docs/data_protocols/antimicrobial_resistance.html}.
+
 \end{thebibliography}

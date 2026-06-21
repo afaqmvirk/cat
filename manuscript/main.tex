@@ -1,20 +1,12 @@
 \documentclass[10pt,twocolumn,letterpaper]{article}
-%% Welcome to Overleaf!
-%% This manuscript uses the STEM Fellowship-style two-column template provided by the user.
 
-%% Language and font encodings
 \usepackage[english]{babel}
-\usepackage[utf8x]{inputenc}
+\usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-
-%% Sets page size and margins
 \usepackage[a4paper,top=3cm,bottom=2cm,left=3cm,right=3cm,marginparwidth=1.75cm]{geometry}
-
-%% Useful packages
 \usepackage{amsmath}
 \usepackage{graphicx}
 \graphicspath{{figures/}{manuscript/figures/}}
-\usepackage[colorinlistoftodos]{todonotes}
 \usepackage[colorlinks=true, allcolors=blue]{hyperref}
 \usepackage[numbers]{natbib}
 \usepackage{url}
@@ -22,205 +14,214 @@
 \usepackage{array}
 \usepackage{multirow}
 \usepackage{float}
+\usepackage{authblk}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+\setlength{\abovecaptionskip}{4pt}
+\setlength{\belowcaptionskip}{2pt}
 \bibliographystyle{unsrt}
 
-%% Title
 \title{
         \usefont{OT1}{bch}{b}{n}
         \normalfont \normalsize \textsc{STEM Fellowship 2026 Inter-University Big Data Challenge} \\ [10pt]
         \huge Auditing Bias in Genomic Antimicrobial Resistance Prediction \\
 }
-\selectlanguage{english}
-\usepackage{authblk}
+
 \author[1]{Afaq Virk}
 \author[2]{Cindy Cheng}
 \author[3]{Thomas Lenh}
 \affil[1]{Carleton University}
 \affil[2]{University of Waterloo}
-\affil[3]{Univerity of Toronto}
-
+\affil[3]{University of Toronto}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-Antimicrobial resistance (AMR) prediction models increasingly use bacterial genomic data to infer whether an isolate is resistant or susceptible to a specific antibiotic. However, public genomic surveillance datasets are often unevenly sampled across geography, specimen source, time, and bacterial lineage, which may cause models to appear accurate under random train-test evaluation while generalizing poorly to underrepresented contexts. This study developed a bias-aware auditing pipeline for AMR prediction using \textit{Escherichia coli} and Shigella ciprofloxacin susceptibility data from public genomic surveillance resources. AMR genotypes were encoded as binary features and used to train baseline logistic regression and random forest classifiers. Model performance was first assessed using a standard stratified random train-test split, then compared with bias-aware evaluations based on held-out SNP clusters, geographic locations, sources, and isolation types. The auditor also summarized class imbalance, metadata missingness, subgroup representation, subgroup resistance prevalence, and model performance gaps. In the baseline random split, logistic regression achieved 0.975 AUROC and 0.908 F1 score, while random forest achieved approximately 0.981 AUROC and 0.891--0.896 F1 score. The SNP-cluster-aware split remained strong, while source-held-out and isolation-type-held-out audits revealed larger instability in some surveillance contexts. These findings suggest that AMR prediction models should be evaluated not only by overall accuracy, but also by robustness across surveillance contexts. The proposed workflow provides a reproducible framework for identifying possible overconfidence in genomic AMR prediction models built from uneven public datasets.
-\end{abstract} \\ 
-\\ 
-{\textbf{Keywords} \\
-antimicrobial resistance, machine learning, genomic surveillance, bias audit, model generalizability}
+Antimicrobial resistance (AMR) prediction models increasingly use bacterial genomic data to infer whether an isolate is resistant or susceptible to a specific antibiotic. However, public genomic surveillance datasets are unevenly sampled across geography, specimen source, and bacterial lineage, so models may appear accurate under random train-test evaluation while generalizing less reliably across surveillance contexts. We developed a task-configurable AMR prediction auditor that trains genotype-based resistance classifiers and compares ordinary random-split performance with surveillance-aware stress tests. The auditor was applied to three NCBI-derived pathogen-antibiotic tasks: \textit{E. coli}/Shigella ciprofloxacin resistance, \textit{E. coli}/Shigella ceftriaxone resistance, and \textit{Salmonella enterica} ciprofloxacin resistance. AMR genotypes were encoded as binary features and used to train rule-based, logistic regression, and random forest models. Across tasks, logistic regression achieved high random-split performance, with F1 scores of 0.908, 0.931, and 0.957, respectively. However, bias-aware evaluations revealed task-specific instability. \textit{E. coli}/Shigella ciprofloxacin was most sensitive to isolation-type holdout, \textit{E. coli}/Shigella ceftriaxone to country and isolation-type holdout, and \textit{Salmonella} ciprofloxacin to SNP-cluster and country holdout. These findings show that high aggregate random-split performance does not fully summarize AMR model reliability. The proposed auditor provides a reproducible workflow for reporting metadata coverage, subgroup performance, warning flags, and surveillance-aware generalization checks for genomic AMR prediction models.
+\end{abstract}
+
+\noindent\textbf{Keywords:} antimicrobial resistance, machine learning, genomic surveillance, bias audit, model generalizability
 
 \section{Introduction}
 
 Antimicrobial resistance (AMR) is a major global health threat because resistant bacterial infections can reduce the effectiveness of standard therapies, increase morbidity and mortality, and complicate antimicrobial stewardship. A global analysis estimated that bacterial AMR was associated with millions of deaths in 2019, emphasizing the importance of accurate resistance surveillance and prediction \cite{murray2022global}. As bacterial whole-genome sequencing becomes more widely used in microbiology and public health, genomic data are increasingly being used to predict whether bacterial isolates are resistant or susceptible to specific antibiotics.
 
-Machine learning has become a promising approach for genomic AMR prediction. Previous studies have shown that bacterial genome features can be used to predict susceptibility phenotypes across multiple pathogen-antibiotic combinations \cite{davis2016patric,ren2022prediction}. Tools such as AMRFinderPlus identify AMR genes and resistance-associated mutations, making it possible to link genotype information with observed antimicrobial susceptibility testing (AST) phenotypes \cite{feldgarden2021amrfinderplus}. However, high predictive performance under ordinary random train-test splits does not necessarily demonstrate that a model will generalize across real-world surveillance contexts.
+Machine learning has become a promising approach for genomic AMR prediction. Previous studies have shown that bacterial genome features can be used to predict susceptibility phenotypes across pathogen-antibiotic combinations \cite{davis2016patric,ren2022prediction}. Tools such as AMRFinderPlus identify AMR genes and resistance-associated mutations, making it possible to link genotype information with observed antimicrobial susceptibility testing (AST) phenotypes \cite{feldgarden2021amrfinderplus}. However, high predictive performance under ordinary random train-test splits does not necessarily demonstrate that a model will generalize across real-world surveillance contexts.
 
-Public genomic surveillance datasets are shaped by where sequencing is available, which outbreaks are investigated, which pathogens are prioritized, and which isolates are submitted to public databases. These processes can produce uneven sampling across countries, specimen sources, collection periods, and bacterial lineages. This matters because a machine learning model may learn patterns that are correlated with resistance in a particular dataset without learning generalizable resistance biology. For example, if resistant isolates are concentrated in a specific bacterial lineage, a model may learn lineage-associated markers rather than resistance mechanisms. Prior work has shown that biased sampling and bacterial population structure can confound machine learning prediction of AMR \cite{yu2025biased}. Surveillance systems may also contain sampling and laboratory-practice biases that affect how AMR patterns are interpreted \cite{rempel2011surveillance}.
+Public genomic surveillance datasets are shaped by where sequencing is available, which outbreaks are investigated, which pathogens are prioritized, and which isolates are submitted to public databases. These processes can produce uneven sampling across countries, specimen sources, collection periods, and bacterial lineages. This matters because a machine learning model may learn patterns that are correlated with resistance in a particular dataset without learning generalizable resistance biology. Prior work has shown that biased sampling, population structure, species composition, location, and time can confound genotype-based AMR prediction \cite{prosperi2022bias,yu2025biased}. Surveillance systems may also contain sampling and laboratory-practice biases that affect how AMR patterns are interpreted \cite{rempel2011surveillance}.
 
-This project asks whether a genomic AMR prediction model for \textit{E. coli} and Shigella ciprofloxacin resistance maintains performance across bias-aware evaluation settings. Instead of treating the AMR prediction model as the final product, we treat it as an object to be audited. The objective was to build a reproducible pipeline that trains baseline AMR prediction models, evaluates ordinary random-split performance, and then compares those results with performance under SNP-cluster-aware, location-held-out, and source-held-out evaluation. We hypothesized that random-split evaluation may overestimate model generalizability if the dataset contains uneven surveillance structure.
+This project asks whether genotype-based AMR prediction models that perform well under random train-test splits remain stable under surveillance-aware evaluations, and whether the dominant audit failure modes differ across pathogen-antibiotic tasks. Instead of treating the AMR prediction model as the final product, we treat it as an object to be audited. The objective was to build a reproducible, task-configurable pipeline that trains baseline AMR prediction models, evaluates ordinary random-split performance, and compares those results with performance under SNP-cluster-aware, country-held-out, location-held-out, source-held-out, and isolation-type-held-out evaluation.
 
 \section{Materials \& Methods}
 
-\subsection{Dataset construction}
+\subsection{Data sources and task construction}
 
-We used public isolate-level data from NCBI Pathogen Detection and associated AST records \cite{ncbi_pathogens}. Two tabular files were compiled: an isolate metadata table containing organism information, AMR genotypes, geographic metadata, isolation source metadata, and SNP cluster identifiers; and an AST phenotype table containing antibiotic susceptibility results. These files were merged using BioSample identifiers. The analysis was restricted to \textit{E. coli} and Shigella isolates with ciprofloxacin susceptibility phenotypes.
+We used public isolate-level data from NCBI Pathogen Detection and associated AST records \cite{ncbi_pathogens}. For each task, two tabular files were compiled: an isolate metadata table containing organism information, AMR genotypes, geographic metadata, isolation source metadata, isolation type, and SNP cluster identifiers; and an AST phenotype table containing antibiotic susceptibility results. These files were merged using BioSample identifiers. Three pathogen-antibiotic tasks were evaluated: \textit{E. coli}/Shigella ciprofloxacin resistance, \textit{E. coli}/Shigella ceftriaxone resistance, and \textit{Salmonella enterica} ciprofloxacin resistance.
 
-Only isolates labelled resistant or susceptible were retained. Isolates with missing ciprofloxacin phenotype labels were excluded. Intermediate phenotypes were excluded from the first version of the analysis to maintain a binary classification task. The final target variable was encoded as \texttt{ciprofloxacin\_resistant}, where resistant isolates were assigned a value of 1 and susceptible isolates were assigned a value of 0.
+Only isolates labelled resistant or susceptible were retained. Intermediate, nonsusceptible, not-defined, or missing phenotypes were excluded to maintain a binary classification task. Each final target variable was encoded as an antibiotic-specific resistant label, where resistant isolates were assigned a value of 1 and susceptible isolates were assigned a value of 0.
 
-\subsection{Feature engineering}
+\subsection{Genotype feature encoding}
 
-AMR genotype strings were parsed into binary features. Each unique AMR gene or resistance-associated mutation observed in the dataset was converted into a separate feature column. A value of 1 indicated that the feature was present in a given isolate, and a value of 0 indicated that it was absent. Metadata variables such as location, isolation source, isolation type, and SNP cluster were retained for auditing but were not used as predictors in the main genotype-based AMR models. This design reduced the risk that the main model would directly learn surveillance context as a shortcut.
+AMR genotype strings were parsed into binary features. Each unique AMR gene or resistance-associated mutation observed in a task was converted into a separate feature column. A value of 1 indicated that the feature was present in a given isolate, and a value of 0 indicated that it was absent. Metadata variables such as location, source, isolation type, and SNP cluster were retained for auditing but were not used as predictors in the main genotype-based AMR models. This design reduced the risk that the main model would directly learn surveillance context as a shortcut.
 
-\subsection{Baseline machine learning models}
+\subsection{Audit workflow}
 
-Two baseline classifiers were trained: logistic regression and random forest. Logistic regression was selected as an interpretable baseline because its coefficients can be inspected to identify AMR genotype features associated with resistance. Random forest was selected as a nonlinear comparison model because it can capture interactions among genotype features. Both models used class weighting to account for imbalance between resistant and susceptible isolates.
+The auditor was designed so that each pathogen-antibiotic pair could be specified with a task configuration defining the organism group, antibiotic, target column, genotype feature prefix, metadata columns, and output directory. The same code path was used across all three tasks. The auditor produced a dataset summary, metadata missingness report, representation tables, random-split model metrics, bias-aware split metrics, subgroup performance tables, warning flags, figures, and a reproducible task-specific audit report.
 
-The initial benchmark used a stratified 80/20 train-test split. Stratification preserved the resistant/susceptible class distribution across training and test sets. Model performance was evaluated using accuracy, precision, recall, F1 score, area under the receiver operating characteristic curve (AUROC), and confusion matrices. AUROC was used to evaluate ranking performance, while F1, precision, and recall were used to assess classification performance in the presence of class imbalance.
+\subsection{Statistical learning framework}
 
-\subsection{Bias-aware auditing strategy}
+For each task, let $i=1,\ldots,n$ index isolates. Each isolate was represented by a binary AMR genotype vector $\mathbf{x}_i \in \{0,1\}^{p}$, where $x_{ij}=1$ if AMR marker $j$ was detected in isolate $i$ and $x_{ij}=0$ otherwise. The binary phenotype was $y_i \in \{0,1\}$, with $y_i=1$ for resistant isolates and $y_i=0$ for susceptible isolates. Metadata variables such as country, source bucket, isolation type, and SNP cluster were represented separately as audit variables $z_i$ and were not included in $\mathbf{x}_i$ for the main models.
 
-The auditor compared ordinary random-split performance with evaluations designed to test generalizability across surveillance contexts. First, subgroup performance was calculated within the random test set for location, isolation source, and other metadata groups with sufficient sample size. This identified whether high overall performance masked weaker performance in specific subgroups.
+The logistic regression model estimated
+\[
+P(y_i=1\mid \mathbf{x}_i)=\sigma(\beta_0+\mathbf{x}_i^\top\boldsymbol{\beta}),
+\]
+where $\sigma(t)=1/(1+e^{-t})$. Class weights were used when fitting the loss function so that the minority resistant class contributed more heavily than it would under an unweighted objective. The random forest estimated resistance probability as an average over decision trees, while the rule-based model predicted resistance when any task-specific marker pattern was present.
 
-Second, a SNP-cluster-aware split was used to reduce leakage between genetically related isolates. In this evaluation, isolates from the same SNP cluster were kept together so that the same cluster did not appear in both training and testing data. This split tested whether the model could generalize to genetically distinct isolates rather than closely related isolates.
+For a held-out surveillance group $g$, the auditor trained on $\{i:z_i\neq g\}$ and tested on $\{i:z_i=g\}$. For the SNP-cluster-aware split, all isolates sharing a SNP cluster were assigned to the same side of the train-test split, so no cluster appeared in both sets. The main robustness quantity was the performance gap
+\[
+\Delta_{\mathrm{F1}}=\mathrm{F1}_{\mathrm{random}}-\mathrm{F1}_{\mathrm{audit}},
+\]
+where larger positive values indicate that ordinary random splitting overstates performance under a surveillance-aware stress test. F1 was computed as $2PR/(P+R)$, where $P$ is precision and $R$ is recall.
 
-Third, location-held-out evaluation was performed by training the model on all locations except one and testing on the held-out location. This procedure was repeated for locations with sufficient sample size and both resistant and susceptible examples. Fourth, source-held-out evaluation was performed similarly using isolation source or source type, depending on metadata completeness. These evaluations tested whether model performance was stable across geographic and sampling contexts.
+\subsection{Model training and performance metrics}
 
-\subsection{Representation and missingness audit}
+Three baseline classifiers were evaluated. The rule-based baseline predicted resistance when known resistance-marker patterns were present in the AMR genotype features. Logistic regression was selected as the primary interpretable machine learning model because coefficients can be inspected to identify genotype features associated with resistance. Random forest was selected as a nonlinear comparison model because it can capture feature interactions. Logistic regression and random forest used class weighting to account for imbalance between resistant and susceptible isolates.
 
-Before interpreting model results, the dataset was audited for representation patterns. We calculated isolate counts by resistance phenotype, location, isolation source, isolation type, and SNP cluster. We also calculated resistance prevalence within major metadata groups and measured missingness for key audit variables. These summaries were used to determine whether some surveillance contexts were overrepresented or underrepresented in the dataset.
+The initial benchmark used a stratified 80/20 train-test split. Stratification preserved the resistant/susceptible class distribution across training and test sets. Logistic regression was trained with class weighting, the \texttt{liblinear} solver, and a maximum iteration limit of 2000. Random forest was trained with 300 trees, class weighting, a minimum leaf size of 2, and a fixed random seed. Model performance was evaluated using accuracy, precision, recall, F1 score, area under the receiver operating characteristic curve (AUROC), and confusion matrices. AUROC was used to evaluate ranking performance, while F1, precision, and recall were used to assess classification performance in the presence of class imbalance.
+
+\subsection{Surveillance-aware evaluation}
+
+The auditor compared random-split performance with evaluations designed to test generalizability across surveillance contexts. First, a SNP-cluster-aware split was used to reduce leakage between genetically related isolates. Isolates from the same SNP cluster were kept together so that the same cluster did not appear in both training and testing data.
+
+Second, country-held-out and location-held-out evaluations were performed by training the model on all groups except one and testing on the held-out group. Third, source-bucket-held-out evaluation grouped messy isolation source strings into broader categories such as urine, blood or sepsis, fecal/cecal/rectal, poultry food, beef food, pork food, other food, and other. Fourth, isolation-type-held-out evaluation tested transfer between broad surveillance contexts such as clinical and environmental/other isolates. For held-out evaluations, results were summarized as medians across eligible held-out groups, while the lowest-F1 group was recorded as a warning target. Subgroup performance within the random test split was also calculated for metadata groups with sufficient sample size.
 
 \section{Results}
 
-\subsection{Dataset composition}
+\subsection{Task datasets and metadata coverage}
 
-After merging isolate metadata and AST phenotype records, the final dataset contained 8,008 isolates with ciprofloxacin resistant or susceptible labels. Of these, 6,519 were susceptible and 1,489 were resistant. This corresponded to a resistance prevalence of 18.6\%. The dataset contained 759 binary AMR genotype features after parsing the AMR genotype column.
-
-\begin{table}[H]
-\centering
-\caption{Dataset composition for the \textit{E. coli}/Shigella ciprofloxacin prediction task.}
-\label{tab:dataset_composition}
-\begin{tabular}{lr}
-\toprule
-Dataset characteristic & Value \\
-\midrule
-Total isolates & 8,008 \\
-Susceptible isolates & 6,519 \\
-Resistant isolates & 1,489 \\
-Resistance prevalence & 18.6\% \\
-Binary AMR genotype features & 759 \\
-Antibiotic & Ciprofloxacin \\
-Organism group & \textit{E. coli} and Shigella \\
-\bottomrule
-\end{tabular}
-\end{table}
-
-The representation audit showed that isolates were unevenly distributed across metadata groups. The most common locations were USA: District of Columbia, USA:Boston, Netherlands, USA: California, and Canada:Quebec, while many locations had relatively few isolates. Isolation sources were also unevenly represented, with urine, poultry food, other food, beef food, and fecal/cecal/rectal sources accounting for a large share of the dataset. Missingness was highest for SNP cluster metadata, which was absent for 56.99\% of isolates, limiting the extent to which cluster-aware results could be interpreted.
-
-\subsection{Baseline random-split model performance}
-
-Under the stratified random train-test split, both genotype-based models achieved strong predictive performance. Logistic regression achieved an accuracy of 0.964, precision of 0.861, recall of 0.960, F1 score of 0.908, and AUROC of 0.975. Random forest achieved an accuracy of 0.959, precision of 0.847, recall of 0.950, F1 score of 0.896, and AUROC of 0.981.
-
-\begin{table}[H]
-\centering
-\caption{Baseline AMR model performance under a stratified random train-test split.}
-\label{tab:baseline_performance}
-\begin{tabular}{lrrrrr}
-\toprule
-Model & Accuracy & Precision & Recall & F1 & AUROC \\
-\midrule
-Logistic regression & 0.964 & 0.861 & 0.960 & 0.908 & 0.975 \\
-Random forest & 0.959 & 0.847 & 0.950 & 0.896 & 0.981 \\
-\bottomrule
-\end{tabular}
-\end{table}
-
-The confusion matrix for logistic regression contained 1,258 true susceptible predictions, 46 false resistant predictions, 12 false susceptible predictions, and 286 true resistant predictions. These results indicate that AMR genotype features contain strong predictive signal for ciprofloxacin resistance in this dataset.
-
-\subsection{Important genotype features}
-
-The top positive logistic regression coefficients were associated with quinolone resistance markers, including \texttt{qnrB19}, \texttt{qnrS1}, \texttt{gyrA\_S83L}, \texttt{qnrS2}, \texttt{gyrA\_D87G}, \texttt{parC\_E84V}, and \texttt{parC\_S80I}. These features increased the predicted probability of ciprofloxacin resistance. Features with negative coefficients were associated with lower predicted resistance probability. These results provide an interpretable summary of which genotype features contributed most strongly to the model's predictions.
-
-\begin{figure}[H]
-  \centering
-  \includegraphics[width=0.45\textwidth]{figures/top_logistic_coefficients.png}
-  \caption{Top AMR genotype features associated with ciprofloxacin resistance in the logistic regression model.}
-  \label{fig:top_coefficients}
-\end{figure}
-
-\subsection{Bias-aware split performance}
-
-When evaluated using bias-aware splits, model performance did not collapse under SNP-cluster-aware splitting. Instead, the SNP-cluster-aware audit remained strong, suggesting that the genotype features retained useful signal across the available cluster metadata. This finding should be interpreted on the subset of isolates with SNP-cluster annotations.
-
-Location-held-out evaluation showed that performance varied across held-out locations. Source-held-out and isolation-type-held-out evaluations showed larger instability, with weaker classification performance for some surveillance contexts than would be expected from the aggregate random-split metrics alone. These results suggest that aggregate random-split performance does not fully capture model behavior across surveillance contexts.
+The three final task datasets contained 7,247 to 9,582 isolates and 148 to 759 AMR genotype features (Table~\ref{tab:dataset_composition}). The two \textit{E. coli}/Shigella tasks had similar SNP-cluster coverage, approximately 43--44\%, while the \textit{Salmonella} ciprofloxacin task had much higher SNP-cluster coverage at 96.9\%. This difference is important because cluster-aware evaluation is more complete when cluster metadata are available for most isolates.
 
 \begin{table*}[t]
 \centering
-\caption{Random and bias-aware model evaluation results from the regenerated audit. Held-out rows report medians across eligible held-out groups.}
-\label{tab:audit_performance}
-\begin{tabular}{llrrrrr}
+\caption{Dataset composition across the three AMR prediction tasks.}
+\label{tab:dataset_composition}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrrr}
 \toprule
-Model & Evaluation split & Accuracy & Precision & Recall & F1 & AUROC \\
+Task & Organism and antibiotic & Isolates & Susc. & Resist. & Resist. rate & AMR feat. & SNP cov. \\
 \midrule
-Logistic regression & Random & 0.964 & 0.861 & 0.960 & 0.908 & 0.975 \\
-Logistic regression & SNP-cluster-aware & 0.953 & 0.874 & 0.938 & 0.905 & 0.966 \\
-Logistic regression & Location-held-out & 0.989 & 0.956 & 0.921 & 0.891 & 0.983 \\
-Logistic regression & Source-bucket-held-out & 0.899 & 0.803 & 0.902 & 0.856 & 0.956 \\
-Logistic regression & Isolation-type-held-out & 0.906 & 0.826 & 0.630 & 0.631 & 0.907 \\
-Random forest & Random & 0.959 & 0.847 & 0.950 & 0.896 & 0.981 \\
-Random forest & SNP-cluster-aware & 0.946 & 0.861 & 0.920 & 0.890 & 0.979 \\
+Ecoli-cipro & \textit{E. coli}/Shigella + ciprofloxacin & 8,008 & 6,519 & 1,489 & 18.6\% & 759 & 43.0\% \\
+Ecoli-cef & \textit{E. coli}/Shigella + ceftriaxone & 7,247 & 5,672 & 1,575 & 21.7\% & 700 & 44.0\% \\
+Salmonella-cipro & \textit{S. enterica} + ciprofloxacin & 9,582 & 8,827 & 755 & 7.9\% & 148 & 96.9\% \\
 \bottomrule
 \end{tabular}
+}
 \end{table*}
 
-\begin{figure}[H]
+\subsection{Random-split model performance}
+
+All three tasks showed strong random-split performance (Table~\ref{tab:random_performance}). Logistic regression achieved F1 scores of 0.908, 0.931, and 0.957 for \textit{E. coli}/Shigella ciprofloxacin, \textit{E. coli}/Shigella ceftriaxone, and \textit{Salmonella} ciprofloxacin, respectively. Random forest also achieved high AUROC values across tasks. The rule-based model behaved differently by task: it was competitive for \textit{Salmonella} ciprofloxacin, moderately strong for \textit{E. coli}/Shigella ciprofloxacin, and much weaker for \textit{E. coli}/Shigella ceftriaxone.
+
+\begin{table*}[t]
+\centering
+\caption{Random-split model performance across tasks.}
+\label{tab:random_performance}
+\scriptsize
+\setlength{\tabcolsep}{5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Task & Rule F1 & Rule AUROC & Logistic F1 & Logistic AUROC & RF F1 & RF AUROC \\
+\midrule
+\textit{E. coli}/Shigella + ciprofloxacin & 0.830 & 0.943 & 0.908 & 0.975 & 0.897 & 0.981 \\
+\textit{E. coli}/Shigella + ceftriaxone & 0.653 & 0.848 & 0.931 & 0.984 & 0.850 & 0.970 \\
+\textit{Salmonella} + ciprofloxacin & 0.960 & 0.975 & 0.957 & 0.987 & 0.953 & 0.988 \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}
+
+\begin{figure}[tbp]
   \centering
-  \includegraphics[width=0.45\textwidth]{figures/random_vs_audit_f1.png}
-  \caption{Comparison of random-split and bias-aware F1 performance from the regenerated auditor output.}
-  \label{fig:random_vs_audit}
+  \includegraphics[width=0.44\textwidth]{figures/random_split_model_f1.png}
+  \caption{Random-split F1 scores for rule-based, logistic regression, and random forest models across tasks.}
+  \label{fig:random_split_model_f1}
 \end{figure}
 
-\subsection{Subgroup performance}
+\subsection{Surveillance-aware audit performance}
 
-Subgroup performance analysis within the random test set showed that some groups had lower recall or F1 score than the overall test set. The largest performance gaps among eligible groups were observed for USA:IA, the other source bucket, pork food, and beef food. Some subgroups had too few resistant or susceptible isolates to support stable AUROC estimates, so those groups were excluded from subgroup AUROC reporting or interpreted cautiously.
+The auditor showed that high random-split performance did not imply identical behavior under surveillance-aware evaluation (Table~\ref{tab:audit_summary}). The \textit{E. coli}/Shigella ciprofloxacin task showed little change under SNP-cluster-aware evaluation, with logistic regression F1 decreasing only from 0.908 to 0.905, but isolation-type-held-out F1 was lower at 0.631. The \textit{E. coli}/Shigella ceftriaxone task also remained strong under SNP-cluster-aware evaluation, with F1 of 0.914, but country-held-out and isolation-type-held-out F1 values were lower at 0.735 and 0.770. The \textit{Salmonella} ciprofloxacin task had the strongest random-split performance but showed a larger SNP-cluster-aware F1 drop from 0.957 to 0.786, along with a country-held-out F1 of 0.551.
 
-\begin{figure}[H]
+\begin{table*}[t]
+\centering
+\caption{Logistic regression F1 and AUROC under random and surveillance-aware evaluation. Held-out rows report medians across eligible held-out groups.}
+\label{tab:audit_summary}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+Task & \multicolumn{2}{c}{Random} & \multicolumn{2}{c}{SNP-aware} & \multicolumn{2}{c}{Country} & \multicolumn{2}{c}{Source} & \multicolumn{2}{c}{Isolation type} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+ & F1 & AUROC & F1 & AUROC & F1 & AUROC & F1 & AUROC & F1 & AUROC \\
+\midrule
+Ecoli-cipro & 0.908 & 0.975 & 0.905 & 0.966 & 0.819 & 0.940 & 0.856 & 0.956 & 0.631 & 0.907 \\
+Ecoli-cef & 0.931 & 0.984 & 0.914 & 0.972 & 0.735 & 0.797 & 0.958 & 0.981 & 0.770 & 0.949 \\
+Salmonella-cipro & 0.957 & 0.987 & 0.786 & 0.962 & 0.551 & 0.906 & 0.839 & 0.993 & 0.762 & 0.973 \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}
+
+\begin{figure}[tbp]
   \centering
-  \includegraphics[width=0.45\textwidth]{figures/subgroup_f1_scores.png}
-  \caption{Lowest subgroup F1 scores across eligible metadata groups in the random test split.}
-  \label{fig:subgroup_f1}
+  \includegraphics[width=0.44\textwidth]{figures/multitask_audit_f1.png}
+  \caption{Random and surveillance-aware logistic regression F1 scores across tasks.}
+  \label{fig:multitask_audit_f1}
 \end{figure}
+
+\subsection{Metadata coverage affected audit confidence}
+
+The auditor also identified metadata completeness as a result in itself. SNP-cluster coverage was 43.0\% for \textit{E. coli}/Shigella ciprofloxacin and 44.0\% for \textit{E. coli}/Shigella ceftriaxone, so cluster-aware results for those tasks should be interpreted as subset analyses. In contrast, \textit{Salmonella} ciprofloxacin had 96.9\% SNP-cluster coverage, making the SNP-cluster-aware audit more complete. Thus, the auditor distinguished between two problems: performance instability under a stress test, and limited confidence in a stress test because relevant metadata were missing.
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=0.44\textwidth]{figures/snp_cluster_coverage.png}
+  \caption{SNP-cluster metadata coverage differed substantially across tasks.}
+  \label{fig:snp_coverage}
+\end{figure}
+
+\subsection{Resistance markers learned by the model}
+
+Logistic regression coefficients provided an interpretable check on whether the models used biologically plausible genotype features. For ciprofloxacin tasks, top positive features included quinolone resistance markers such as \texttt{gyrA}, \texttt{parC}, and \texttt{qnr} variants. For the ceftriaxone task, top positive features included beta-lactamase genes such as \texttt{blaCMY}, \texttt{blaCTX-M}, \texttt{blaSHV}, and \texttt{blaKPC}. These patterns suggest that the models captured expected resistance-associated features, even though audit performance varied across surveillance contexts.
 
 \section{Discussion}
 
-This project developed and demonstrated a bias-aware auditing workflow for genomic AMR prediction. The baseline AMR models achieved strong performance under ordinary random-split evaluation, showing that AMR genotype features can predict ciprofloxacin resistance in the compiled \textit{E. coli} and Shigella dataset. However, the audit results show that model performance should not be interpreted only through aggregate random-split metrics. Performance under SNP-cluster-aware, location-held-out, and source-held-out evaluation provides additional information about whether the model generalizes across genetic and surveillance contexts.
+This project developed and demonstrated a task-configurable auditing workflow for genomic AMR prediction. Across all three pathogen-antibiotic tasks, genotype-based models achieved strong random-split performance, showing that AMR genotype features contained substantial predictive signal. However, the audit results show that model performance should not be interpreted only through aggregate random-split metrics. The dominant weakness differed by task: \textit{E. coli}/Shigella ciprofloxacin was most sensitive to isolation-type holdout, \textit{E. coli}/Shigella ceftriaxone to country and isolation-type holdout, and \textit{Salmonella} ciprofloxacin to SNP-cluster and country holdout.
 
-The SNP-cluster-aware evaluation did not show model collapse in this case study, which suggests that AMR genotype features generalized reasonably well across the available cluster metadata. In contrast, variation across locations, source buckets, and isolation types suggests that uneven surveillance coverage can still affect model reliability for underrepresented contexts. These audit results support reporting both aggregate random-split metrics and surveillance-aware performance checks.
+These findings support the value of auditing AMR models across genetic, geographic, source-related, and isolation-context splits. The same antibiotic did not behave identically across organisms: ciprofloxacin prediction was stable across available SNP clusters for \textit{E. coli}/Shigella, but less stable for \textit{Salmonella}. Similarly, the same organism group did not behave identically across antibiotics: \textit{E. coli}/Shigella ciprofloxacin and ceftriaxone had different rule-based baseline performance and different held-out audit patterns. Therefore, audit conclusions should be task-specific rather than assumed to generalize across all organisms or drugs.
 
-The main contribution of this project is not a new clinical diagnostic model. Instead, the contribution is a reproducible framework for auditing AMR prediction models under uneven genomic surveillance. This distinction is important because AMR prediction models may influence research priorities, surveillance interpretation, and future diagnostic support tools. Models that perform well only in heavily sampled settings may be less reliable for underrepresented regions, specimen sources, or bacterial lineages.
+A second finding is that AUROC and F1 can tell different stories. Several held-out evaluations retained high AUROC while F1 declined. This indicates that the model may still rank isolates reasonably well while the default classification threshold transfers poorly to a shifted context. For AMR prediction studies, reporting AUROC alone may therefore hide classification instability relevant to downstream interpretation.
 
-This study has several limitations. First, public surveillance data may not represent the true clinical incidence of AMR. Isolates are submitted through non-random processes shaped by sequencing capacity, outbreak investigation, public health priorities, and database submission practices. Second, metadata fields such as location and isolation source may be missing, inconsistent, or recorded at different levels of detail. Third, AMR genotype features were derived from existing database annotations rather than raw genome processing, so the model depends on the completeness and consistency of those annotations. Fourth, the analysis focused on one pathogen-antibiotic task, so results may not generalize to other organisms or drugs. Finally, subgroup metrics can be unstable when subgroups contain few isolates or lack both resistant and susceptible examples.
+The main contribution of this project is not a new clinical diagnostic model. Instead, the contribution is a reusable framework for auditing AMR prediction models under uneven genomic surveillance. The auditor identifies where random-split performance appears robust, where performance changes under stress tests, where subgroup metrics are unstable, and where metadata missingness limits confidence. This distinction is important because public genomic surveillance data are not randomly sampled and may overrepresent particular regions, sources, lineages, or outbreak contexts.
 
-Future work should extend this auditor to multiple pathogen-antibiotic pairs, compare results across NCBI and BV-BRC data sources \cite{bvbrc_amr}, incorporate true collection dates where available, and evaluate additional lineage-aware splits. The workflow could also be expanded into an interactive dashboard that allows users to upload an AMR prediction dataset and automatically generate a model audit report.
+This study has several limitations. First, public surveillance data may not represent the true clinical incidence of AMR. Isolates are submitted through non-random processes shaped by sequencing capacity, outbreak investigation, public health priorities, and database submission practices. Second, metadata fields such as location and isolation source may be missing, inconsistent, or recorded at different levels of detail. Third, AMR genotype features were derived from existing database annotations rather than raw genome processing, so the model depends on the completeness and consistency of those annotations. Fourth, subgroup and held-out metrics can be unstable when groups contain few resistant or susceptible isolates. Finally, the three tasks were selected based on data availability and should not be interpreted as a complete survey of AMR prediction reliability.
+
+Future work should extend the auditor to additional pathogen-antibiotic pairs, compare results across NCBI and BV-BRC data sources \cite{bvbrc_amr}, incorporate true collection dates where available, and evaluate additional lineage-aware and temporal splits. The workflow could also be expanded into an interactive dashboard that allows users to upload an AMR prediction dataset and automatically generate a model audit report.
 
 \section{Conclusions}
 
-This study demonstrates a reproducible framework for auditing genomic AMR prediction models under uneven surveillance conditions. By comparing ordinary random-split performance with SNP-cluster-aware, location-held-out, and source-held-out evaluation, the auditor helps identify whether strong model performance reflects generalizable resistance biology or possible sampling structure. The results support the need for AMR prediction studies to report not only overall accuracy, but also subgroup performance, metadata missingness, and robustness across surveillance contexts.
+This study demonstrates a reproducible framework for auditing genomic AMR prediction models under uneven surveillance conditions. Across three AMR prediction tasks, random-split performance was consistently high, but surveillance-aware audits revealed task-specific generalization weaknesses that would have been missed by aggregate metrics alone. The results support reporting not only overall accuracy, but also metadata coverage, subgroup performance, warning flags, and robustness across surveillance contexts.
 
 \section*{Acknowledgements}
 
 The authors thank the challenge organizers and project mentors for their support and feedback.
 
-\appendix
-\section{Model Details}
-
-Logistic regression was trained with class weighting, the \texttt{liblinear} solver, and a maximum iteration limit of 2000. Random forest was trained with 300 trees, class weighting, a minimum leaf size of 2, and a fixed random seed. All analyses were conducted in Python using pandas, NumPy, scikit-learn, matplotlib, and PyYAML.
-
-\section{Additional Audit Outputs}
-
-Additional tables may include full location-held-out results, full source-held-out results, subgroup metrics for all eligible groups, and metadata missingness summaries.
-
-%% The bibliography automatically generates using the .bib file.
 \IfFileExists{bibliography.bib}{%
   \bibliography{bibliography}%
 }{%
