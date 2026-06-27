@@ -1,0 +1,2861 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="710.1425pt" height="320.38pt" viewBox="0 0 710.1425 320.38" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-06-27T14:10:05.719033</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 320.38 
+L 710.1425 320.38 
+L 710.1425 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 54.2225 282.24 
+L 244.598971 282.24 
+L 244.598971 60.48 
+L 54.2225 60.48 
+L 54.2225 282.24 
+z
+" style="fill: none"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 54.2225 282.24 
+L 54.2225 60.48 
+" clip-path="url(#p449827ea72)" style="fill: none; stroke: #96df7f; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <!-- 0 -->
+      <g style="fill: #0b2e00" transform="translate(52.1475 293.679453) scale(0.1 -0.1)">
+       <defs>
+        <path id="BahnschriftCondensed-Regular-276" d="M 1328 -47 
+Q 844 -47 578 225 
+Q 313 497 313 994 
+L 313 3550 
+Q 313 4047 578 4319 
+Q 844 4591 1328 4591 
+Q 1813 4591 2078 4319 
+Q 2344 4047 2344 3550 
+L 2344 994 
+Q 2344 497 2078 225 
+Q 1813 -47 1328 -47 
+z
+M 1328 516 
+Q 1528 516 1639 641 
+Q 1750 766 1750 994 
+L 1750 3550 
+Q 1750 3778 1639 3903 
+Q 1528 4028 1328 4028 
+Q 1128 4028 1017 3903 
+Q 906 3778 906 3550 
+L 906 994 
+Q 906 766 1017 641 
+Q 1128 516 1328 516 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#BahnschriftCondensed-Regular-276"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 88.145606 282.24 
+L 88.145606 60.48 
+" clip-path="url(#p449827ea72)" style="fill: none; stroke: #96df7f; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <!-- 1 -->
+      <g style="fill: #0b2e00" transform="translate(86.800293 293.679453) scale(0.1 -0.1)">
+       <defs>
+        <path id="BahnschriftCondensed-Regular-277" d="M 1409 4544 
+L 1409 0 
+L 816 0 
+L 816 3928 
+L 125 3503 
+L 125 4119 
+L 759 4544 
+L 1409 4544 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#BahnschriftCondensed-Regular-277"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 122.068712 282.24 
+L 122.068712 60.48 
+" clip-path="url(#p449827ea72)" style="fill: none; stroke: #96df7f; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <!-- 2 -->
+      <g style="fill: #0b2e00" transform="translate(120.066368 293.679453) scale(0.1 -0.1)">
+       <defs>
+        <path id="BahnschriftCondensed-Regular-278" d="M 275 0 
+L 275 509 
+L 1294 2319 
+Q 1497 2678 1600 2975 
+Q 1703 3272 1703 3497 
+L 1703 3506 
+Q 1703 3756 1606 3884 
+Q 1509 4013 1319 4013 
+Q 1091 4013 975 3833 
+Q 859 3653 859 3300 
+L 859 3288 
+L 250 3288 
+L 250 3300 
+Q 250 3938 511 4264 
+Q 772 4591 1281 4591 
+Q 1794 4591 2053 4316 
+Q 2313 4041 2313 3500 
+L 2313 3494 
+Q 2313 3228 2206 2884 
+Q 2100 2541 1881 2141 
+L 1022 563 
+L 2306 563 
+L 2306 0 
+L 275 0 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#BahnschriftCondensed-Regular-278"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 155.991818 282.24 
+L 155.991818 60.48 
+" clip-path="url(#p449827ea72)" style="fill: none; stroke: #96df7f; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <!-- 3 -->
+      <g style="fill: #0b2e00" transform="translate(154.006662 293.679453) scale(0.1 -0.1)">
+       <defs>
+        <path id="BahnschriftCondensed-Regular-279" d="M 1238 -47 
+Q 903 -47 668 62 
+Q 434 172 311 380 
+Q 188 588 188 884 
+L 188 1259 
+L 784 1259 
+L 784 928 
+Q 784 741 904 636 
+Q 1025 531 1238 531 
+Q 1441 531 1553 647 
+Q 1666 763 1666 972 
+L 1666 1600 
+Q 1666 1831 1569 1956 
+Q 1472 2081 1297 2081 
+L 978 2081 
+L 978 2644 
+L 1297 2644 
+Q 1434 2644 1512 2744 
+Q 1591 2844 1591 3025 
+L 1591 3650 
+Q 1591 3825 1497 3919 
+Q 1403 4013 1234 4013 
+Q 1056 4013 956 3917 
+Q 856 3822 856 3647 
+L 856 3284 
+L 263 3284 
+L 263 3659 
+Q 263 4106 525 4348 
+Q 788 4591 1266 4591 
+Q 1703 4591 1943 4347 
+Q 2184 4103 2184 3656 
+L 2184 3019 
+Q 2184 2856 2081 2686 
+Q 1978 2516 1791 2372 
+Q 2013 2281 2136 2079 
+Q 2259 1878 2259 1600 
+L 2259 956 
+Q 2259 478 1992 215 
+Q 1725 -47 1238 -47 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#BahnschriftCondensed-Regular-279"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 189.914924 282.24 
+L 189.914924 60.48 
+" clip-path="url(#p449827ea72)" style="fill: none; stroke: #96df7f; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <!-- 4 -->
+      <g style="fill: #0b2e00" transform="translate(187.753986 293.679453) scale(0.1 -0.1)">
+       <defs>
+        <path id="BahnschriftCondensed-Regular-27a" d="M 250 697 
+L 250 1222 
+L 1238 4541 
+L 1853 4541 
+L 903 1259 
+L 2609 1259 
+L 2609 697 
+L 250 697 
+z
+M 1681 -3 
+L 1681 2663 
+L 2275 2663 
+L 2275 -3 
+L 1681 -3 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#BahnschriftCondensed-Regular-27a"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 223.83803 282.24 
+L 223.83803 60.48 
+" clip-path="url(#p449827ea72)" style="fill: none; stroke: #96df7f; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_6">
+      <!-- 5 -->
+      <g style="fill: #0b2e00" transform="translate(221.799748 293.679453) scale(0.1 -0.1)">
+       <defs>
+        <path id="BahnschriftCondensed-Regular-27b" d="M 1300 -47 
+Q 828 -47 570 211 
+Q 313 469 313 938 
+L 313 1131 
+L 906 1131 
+L 906 938 
+Q 906 738 1011 628 
+Q 1116 519 1300 519 
+Q 1491 519 1597 630 
+Q 1703 741 1703 941 
+L 1703 2128 
+Q 1703 2328 1604 2436 
+Q 1506 2544 1331 2544 
+Q 1153 2544 1053 2439 
+Q 953 2334 953 2144 
+L 413 2144 
+L 413 4544 
+L 2259 4544 
+L 2259 3981 
+L 1006 3981 
+L 1006 2894 
+Q 1097 2997 1226 3055 
+Q 1356 3113 1491 3113 
+Q 1878 3113 2087 2855 
+Q 2297 2597 2297 2128 
+L 2297 941 
+Q 2297 469 2036 211 
+Q 1775 -47 1300 -47 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#BahnschriftCondensed-Regular-27b"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_7">
+     <!-- Coefficient -->
+     <g style="fill: #0b2e00" transform="translate(128.081673 309.267344) scale(0.12 -0.12)">
+      <defs>
+       <path id="BahnschriftCondensed-Regular-10" d="M 1369 -47 
+Q 1034 -47 798 90 
+Q 563 228 438 487 
+Q 313 747 313 1116 
+L 313 3425 
+Q 313 3797 438 4056 
+Q 563 4316 798 4453 
+Q 1034 4591 1369 4591 
+Q 1706 4591 1942 4453 
+Q 2178 4316 2301 4056 
+Q 2425 3797 2425 3428 
+L 2425 3234 
+L 1825 3234 
+L 1825 3428 
+Q 1825 3616 1772 3745 
+Q 1719 3875 1617 3944 
+Q 1516 4013 1369 4013 
+Q 1153 4013 1033 3859 
+Q 913 3706 913 3425 
+L 913 1116 
+Q 913 838 1033 684 
+Q 1153 531 1369 531 
+Q 1588 531 1706 684 
+Q 1825 838 1825 1116 
+L 1825 1309 
+L 2425 1309 
+L 2425 1116 
+Q 2425 747 2301 487 
+Q 2178 228 1942 90 
+Q 1706 -47 1369 -47 
+z
+" transform="scale(0.015625)"/>
+       <path id="BahnschriftCondensed-Regular-c8" d="M 1219 -47 
+Q 775 -47 528 200 
+Q 281 447 281 894 
+L 281 2375 
+Q 281 2819 528 3059 
+Q 775 3300 1219 3300 
+Q 1663 3300 1903 3059 
+Q 2144 2819 2144 2375 
+L 2144 884 
+Q 2144 441 1903 197 
+Q 1663 -47 1219 -47 
+z
+M 1213 531 
+Q 1372 531 1461 629 
+Q 1550 728 1550 909 
+L 1550 2350 
+Q 1550 2525 1461 2623 
+Q 1372 2722 1213 2722 
+Q 1056 2722 965 2623 
+Q 875 2525 875 2350 
+L 875 909 
+Q 875 728 965 629 
+Q 1056 531 1213 531 
+z
+" transform="scale(0.015625)"/>
+       <path id="BahnschriftCondensed-Regular-9b" d="M 1269 -47 
+Q 800 -47 540 234 
+Q 281 516 281 1028 
+L 281 2163 
+Q 281 2706 534 3003 
+Q 788 3300 1244 3300 
+Q 1709 3300 1962 3025 
+Q 2216 2750 2216 2247 
+L 2216 1391 
+L 697 1391 
+L 697 1881 
+L 1647 1881 
+L 1647 2234 
+Q 1647 2488 1542 2625 
+Q 1438 2763 1244 2763 
+Q 1056 2763 953 2616 
+Q 850 2469 850 2197 
+L 850 1013 
+Q 850 775 959 642 
+Q 1069 509 1269 509 
+Q 1453 509 1554 607 
+Q 1656 706 1656 888 
+L 1656 909 
+L 2225 909 
+L 2225 888 
+Q 2225 444 1975 198 
+Q 1725 -47 1269 -47 
+z
+" transform="scale(0.015625)"/>
+       <path id="BahnschriftCondensed-Regular-a8" d="M 413 0 
+L 413 3684 
+Q 413 4109 614 4326 
+Q 816 4544 1222 4544 
+L 1591 4544 
+L 1591 3981 
+L 1241 3981 
+Q 1125 3981 1065 3897 
+Q 1006 3813 1006 3681 
+L 1006 0 
+L 413 0 
+z
+M 94 2681 
+L 94 3244 
+L 1591 3244 
+L 1591 2681 
+L 94 2681 
+z
+" transform="scale(0.015625)"/>
+       <path id="BahnschriftCondensed-Regular-af" d="M 338 3909 
+L 338 4503 
+L 931 4503 
+L 931 3909 
+L 338 3909 
+z
+M 338 0 
+L 338 3244 
+L 931 3244 
+L 931 0 
+L 338 0 
+z
+" transform="scale(0.015625)"/>
+       <path id="BahnschriftCondensed-Regular-90" d="M 1263 -47 
+Q 794 -47 537 204 
+Q 281 456 281 919 
+L 281 2288 
+Q 281 2772 537 3036 
+Q 794 3300 1263 3300 
+Q 1734 3300 1992 3034 
+Q 2250 2769 2250 2281 
+L 2250 2175 
+L 1663 2175 
+L 1663 2281 
+Q 1663 2503 1559 2625 
+Q 1456 2747 1272 2747 
+Q 1084 2747 979 2626 
+Q 875 2506 875 2288 
+L 875 919 
+Q 875 722 979 614 
+Q 1084 506 1272 506 
+Q 1456 506 1561 618 
+Q 1666 731 1666 931 
+L 1666 1034 
+L 2256 1034 
+L 2256 931 
+Q 2256 466 1997 209 
+Q 1738 -47 1263 -47 
+z
+" transform="scale(0.015625)"/>
+       <path id="BahnschriftCondensed-Regular-c2" d="M 344 0 
+L 344 3244 
+L 938 3244 
+L 938 0 
+L 344 0 
+z
+M 1731 0 
+L 1731 2250 
+Q 1731 2500 1632 2623 
+Q 1534 2747 1334 2747 
+Q 1134 2747 1036 2619 
+Q 938 2491 938 2231 
+L 872 2697 
+Q 984 3006 1178 3153 
+Q 1372 3300 1616 3300 
+Q 1959 3300 2142 3075 
+Q 2325 2850 2325 2425 
+L 2325 0 
+L 1731 0 
+z
+" transform="scale(0.015625)"/>
+       <path id="BahnschriftCondensed-Regular-e3" d="M 1188 -16 
+Q 784 -16 604 206 
+Q 425 428 425 844 
+L 425 4188 
+L 1019 4188 
+L 1019 844 
+Q 1019 703 1080 625 
+Q 1141 547 1256 547 
+L 1494 547 
+L 1494 -16 
+L 1188 -16 
+z
+M 94 2681 
+L 94 3244 
+L 1494 3244 
+L 1494 2681 
+L 94 2681 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#BahnschriftCondensed-Regular-10"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-c8" transform="translate(41.796875 0)"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-9b" transform="translate(79.6875 0)"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-a8" transform="translate(118.84375 0)"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-a8" transform="translate(144.1875 0)"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-af" transform="translate(171 0)"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-90" transform="translate(190.828125 0)"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-af" transform="translate(228.53125 0)"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-9b" transform="translate(248.359375 0)"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-c2" transform="translate(287.515625 0)"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-e3" transform="translate(329.21875 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13"/>
+     <g id="text_8">
+      <!-- gyrA_D87G -->
+      <g style="fill: #0b2e00" transform="translate(8.64 260.123672) scale(0.12 -0.12)">
+       <defs>
+        <path id="BahnschriftCondensed-Regular-a9" d="M 1244 -1319 
+Q 791 -1319 544 -1076 
+Q 297 -834 297 -397 
+L 297 -319 
+L 888 -319 
+L 888 -397 
+Q 888 -588 988 -692 
+Q 1088 -797 1266 -797 
+Q 1444 -797 1542 -694 
+Q 1641 -591 1641 -403 
+L 1641 3244 
+L 2231 3244 
+L 2231 -403 
+Q 2231 -838 1973 -1078 
+Q 1716 -1319 1244 -1319 
+z
+M 997 -56 
+Q 656 -56 468 197 
+Q 281 450 281 913 
+L 281 2297 
+Q 281 2775 468 3037 
+Q 656 3300 997 3300 
+Q 1219 3300 1405 3150 
+Q 1591 3000 1706 2728 
+L 1641 2284 
+Q 1641 2438 1595 2544 
+Q 1550 2650 1464 2708 
+Q 1378 2766 1256 2766 
+Q 1075 2766 973 2639 
+Q 872 2513 872 2281 
+L 872 919 
+Q 872 709 973 593 
+Q 1075 478 1256 478 
+Q 1378 478 1464 533 
+Q 1550 588 1595 692 
+Q 1641 797 1641 944 
+L 1684 509 
+Q 1597 241 1417 92 
+Q 1238 -56 997 -56 
+z
+" transform="scale(0.015625)"/>
+        <path id="BahnschriftCondensed-Regular-f6" d="M 1741 3244 
+L 2341 3244 
+L 1366 -759 
+Q 1294 -1056 1064 -1204 
+Q 834 -1353 434 -1353 
+L 347 -1353 
+L 347 -791 
+L 434 -791 
+Q 656 -791 776 -697 
+Q 897 -603 938 -416 
+L 1741 3244 
+z
+M 1122 -256 
+L 125 3244 
+L 725 3244 
+L 1422 441 
+L 1122 -256 
+z
+" transform="scale(0.015625)"/>
+        <path id="BahnschriftCondensed-Regular-d8" d="M 344 0 
+L 344 3244 
+L 938 3244 
+L 938 0 
+L 344 0 
+z
+M 1828 2706 
+Q 1806 2706 1781 2706 
+Q 1756 2706 1716 2706 
+Q 1353 2706 1148 2528 
+Q 944 2350 938 2044 
+L 872 2678 
+Q 1028 2969 1276 3134 
+Q 1525 3300 1828 3300 
+Q 1828 3300 1828 3300 
+Q 1828 3300 1828 3300 
+L 1828 2706 
+z
+" transform="scale(0.015625)"/>
+        <path id="BahnschriftCondensed-Regular-2" d="M 94 0 
+L 1144 4544 
+L 1688 4544 
+L 2738 0 
+L 2100 0 
+L 1416 3613 
+L 731 0 
+L 94 0 
+z
+M 766 991 
+L 766 1550 
+L 2113 1550 
+L 2113 991 
+L 766 991 
+z
+" transform="scale(0.015625)"/>
+        <path id="BahnschriftCondensed-Regular-299" d="M 31 -25 
+L 2037 -25 
+L 2037 -587 
+L 31 -587 
+L 31 -25 
+z
+" transform="scale(0.015625)"/>
+        <path id="BahnschriftCondensed-Regular-15" d="M 691 0 
+L 691 563 
+L 1519 563 
+Q 1681 563 1768 659 
+Q 1856 756 1856 934 
+L 1856 3609 
+Q 1856 3788 1768 3884 
+Q 1681 3981 1519 3981 
+L 691 3981 
+L 691 4544 
+L 1500 4544 
+Q 1956 4544 2203 4297 
+Q 2450 4050 2450 3594 
+L 2450 950 
+Q 2450 647 2337 434 
+Q 2225 222 2012 111 
+Q 1800 0 1497 0 
+L 691 0 
+z
+M 313 0 
+L 313 4544 
+L 906 4544 
+L 906 0 
+L 313 0 
+z
+" transform="scale(0.015625)"/>
+        <path id="BahnschriftCondensed-Regular-27e" d="M 1316 -47 
+Q 994 -47 766 68 
+Q 538 184 417 403 
+Q 297 622 297 934 
+L 297 1666 
+Q 297 1916 423 2111 
+Q 550 2306 778 2416 
+Q 578 2513 468 2675 
+Q 359 2838 359 3038 
+L 359 3647 
+Q 359 4097 611 4344 
+Q 863 4591 1316 4591 
+Q 1772 4591 2022 4344 
+Q 2272 4097 2272 3647 
+L 2272 3038 
+Q 2272 2834 2159 2670 
+Q 2047 2506 1844 2416 
+Q 2078 2306 2206 2111 
+Q 2334 1916 2334 1666 
+L 2334 934 
+Q 2334 622 2214 403 
+Q 2094 184 1867 68 
+Q 1641 -47 1316 -47 
+z
+M 1316 531 
+Q 1519 531 1630 645 
+Q 1741 759 1741 963 
+L 1741 1731 
+Q 1741 1913 1630 2011 
+Q 1519 2109 1316 2109 
+Q 1116 2109 1003 2011 
+Q 891 1913 891 1728 
+L 891 956 
+Q 891 756 1003 643 
+Q 1116 531 1316 531 
+z
+M 1316 2672 
+Q 1491 2672 1584 2780 
+Q 1678 2888 1678 3084 
+L 1678 3572 
+Q 1678 3781 1584 3897 
+Q 1491 4013 1316 4013 
+Q 1144 4013 1048 3897 
+Q 953 3781 953 3569 
+L 953 3078 
+Q 953 2884 1048 2778 
+Q 1144 2672 1316 2672 
+z
+" transform="scale(0.015625)"/>
+        <path id="BahnschriftCondensed-Regular-27d" d="M 2191 4544 
+L 2191 4009 
+L 1184 0 
+L 569 0 
+L 1584 3981 
+L 781 3981 
+L 781 3434 
+L 188 3434 
+L 188 4544 
+L 2191 4544 
+z
+" transform="scale(0.015625)"/>
+        <path id="BahnschriftCondensed-Regular-2a" d="M 1406 2447 
+L 2513 2447 
+L 2513 1119 
+Q 2513 750 2384 489 
+Q 2256 228 2012 90 
+Q 1769 -47 1422 -47 
+Q 1069 -47 820 83 
+Q 572 213 442 458 
+Q 313 703 313 1053 
+L 313 3425 
+Q 313 3797 441 4056 
+Q 569 4316 812 4453 
+Q 1056 4591 1403 4591 
+Q 1744 4591 1983 4458 
+Q 2222 4325 2348 4072 
+Q 2475 3819 2475 3459 
+L 2475 3234 
+L 1844 3234 
+L 1844 3459 
+Q 1844 3725 1730 3869 
+Q 1616 4013 1403 4013 
+Q 1166 4013 1036 3859 
+Q 906 3706 906 3425 
+L 906 1053 
+Q 906 806 1040 668 
+Q 1175 531 1422 531 
+Q 1656 531 1787 682 
+Q 1919 834 1919 1109 
+L 1919 1884 
+L 1406 1884 
+L 1406 2447 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#BahnschriftCondensed-Regular-a9"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-f6" transform="translate(38.765625 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-d8" transform="translate(76.3125 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-2" transform="translate(107.5625 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-299" transform="translate(151.796875 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-15" transform="translate(184.125 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-27e" transform="translate(227.296875 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-27d" transform="translate(268.40625 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-2a" transform="translate(306.546875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14"/>
+     <g id="text_9">
+      <!-- qnrS2 -->
+      <g style="fill: #0b2e00" transform="translate(27.16125 218.123672) scale(0.12 -0.12)">
+       <defs>
+        <path id="BahnschriftCondensed-Regular-d7" d="M 1638 -1319 
+L 1638 3244 
+L 2231 3244 
+L 2231 -1319 
+L 1638 -1319 
+z
+M 997 -56 
+Q 656 -56 468 197 
+Q 281 450 281 913 
+L 281 2297 
+Q 281 2775 468 3037 
+Q 656 3300 997 3300 
+Q 1219 3300 1405 3150 
+Q 1591 3000 1706 2728 
+L 1641 2266 
+Q 1641 2419 1595 2525 
+Q 1550 2631 1464 2689 
+Q 1378 2747 1256 2747 
+Q 1078 2747 976 2620 
+Q 875 2494 875 2263 
+L 875 938 
+Q 875 728 976 612 
+Q 1078 497 1256 497 
+Q 1378 497 1464 551 
+Q 1550 606 1595 711 
+Q 1641 816 1641 963 
+L 1684 509 
+Q 1597 241 1417 92 
+Q 1238 -56 997 -56 
+z
+" transform="scale(0.015625)"/>
+        <path id="BahnschriftCondensed-Regular-5d" d="M 1388 -47 
+Q 1031 -47 784 76 
+Q 538 200 409 439 
+Q 281 678 281 1022 
+L 281 1247 
+L 875 1247 
+L 875 1044 
+Q 875 797 1008 664 
+Q 1141 531 1388 531 
+Q 1628 531 1756 664 
+Q 1884 797 1884 1044 
+L 1884 1441 
+Q 1884 1625 1792 1739 
+Q 1700 1853 1553 1934 
+Q 1406 2016 1238 2091 
+Q 1069 2166 901 2256 
+Q 734 2347 593 2476 
+Q 453 2606 368 2798 
+Q 284 2991 284 3275 
+L 284 3538 
+Q 284 4047 568 4319 
+Q 853 4591 1384 4591 
+Q 1903 4591 2178 4314 
+Q 2453 4038 2453 3525 
+L 2453 3288 
+L 1859 3288 
+L 1859 3500 
+Q 1859 3750 1737 3881 
+Q 1616 4013 1384 4013 
+Q 1138 4013 1008 3888 
+Q 878 3763 878 3531 
+L 878 3247 
+Q 878 3047 978 2926 
+Q 1078 2806 1239 2726 
+Q 1400 2647 1578 2566 
+Q 1738 2494 1895 2414 
+Q 2053 2334 2186 2217 
+Q 2319 2100 2398 1912 
+Q 2478 1725 2478 1438 
+L 2478 1022 
+Q 2478 506 2197 229 
+Q 1916 -47 1388 -47 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#BahnschriftCondensed-Regular-d7"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-c2" transform="translate(40.234375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-d8" transform="translate(81.9375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-5d" transform="translate(113.1875 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-278" transform="translate(156.296875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_15"/>
+     <g id="text_10">
+      <!-- gyrA_S83L -->
+      <g style="fill: #0b2e00" transform="translate(9.339375 176.123672) scale(0.12 -0.12)">
+       <defs>
+        <path id="BahnschriftCondensed-Regular-3d" d="M 313 0 
+L 313 4544 
+L 906 4544 
+L 906 0 
+L 313 0 
+z
+M 631 0 
+L 631 563 
+L 2200 563 
+L 2200 0 
+L 631 0 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#BahnschriftCondensed-Regular-a9"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-f6" transform="translate(38.765625 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-d8" transform="translate(76.3125 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-2" transform="translate(107.5625 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-299" transform="translate(151.796875 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-5d" transform="translate(184.125 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-27e" transform="translate(227.234375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-279" transform="translate(268.34375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-3d" transform="translate(308.046875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_16"/>
+     <g id="text_11">
+      <!-- qnrS1 -->
+      <g style="fill: #0b2e00" transform="translate(28.738125 134.123672) scale(0.12 -0.12)">
+       <use xlink:href="#BahnschriftCondensed-Regular-d7"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-c2" transform="translate(40.234375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-d8" transform="translate(81.9375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-5d" transform="translate(113.1875 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-277" transform="translate(156.296875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_17"/>
+     <g id="text_12">
+      <!-- qnrB19 -->
+      <g style="fill: #0b2e00" transform="translate(24.24375 92.123672) scale(0.12 -0.12)">
+       <defs>
+        <path id="BahnschriftCondensed-Regular-e" d="M 688 0 
+L 688 563 
+L 1434 563 
+Q 1638 563 1747 664 
+Q 1856 766 1856 947 
+L 1856 1541 
+Q 1856 1800 1732 1942 
+Q 1609 2084 1403 2084 
+L 688 2084 
+L 688 2647 
+L 1403 2647 
+Q 1591 2647 1694 2775 
+Q 1797 2903 1797 3138 
+L 1797 3600 
+Q 1797 3781 1694 3881 
+Q 1591 3981 1409 3981 
+L 688 3981 
+L 688 4544 
+L 1400 4544 
+Q 1875 4544 2133 4306 
+Q 2391 4069 2391 3634 
+L 2391 3153 
+Q 2391 2831 2239 2623 
+Q 2088 2416 1813 2359 
+Q 2116 2309 2283 2093 
+Q 2450 1878 2450 1531 
+L 2450 931 
+Q 2450 488 2198 244 
+Q 1947 0 1484 0 
+L 688 0 
+z
+M 313 0 
+L 313 4544 
+L 906 4544 
+L 906 0 
+L 313 0 
+z
+" transform="scale(0.015625)"/>
+        <path id="BahnschriftCondensed-Regular-27f" d="M 569 0 
+L 1531 2266 
+L 1681 2153 
+Q 1575 2006 1431 1925 
+Q 1288 1844 1134 1844 
+Q 700 1844 459 2100 
+Q 219 2356 219 2825 
+L 219 3478 
+Q 219 4009 486 4300 
+Q 753 4591 1238 4591 
+Q 1722 4591 1987 4303 
+Q 2253 4016 2253 3494 
+L 2253 2903 
+Q 2253 2553 2158 2308 
+Q 2063 2063 1944 1778 
+L 1209 0 
+L 569 0 
+z
+M 1238 2422 
+Q 1438 2422 1548 2547 
+Q 1659 2672 1659 2894 
+L 1659 3519 
+Q 1659 3753 1548 3883 
+Q 1438 4013 1238 4013 
+Q 1038 4013 925 3883 
+Q 813 3753 813 3516 
+L 813 2891 
+Q 813 2669 925 2545 
+Q 1038 2422 1238 2422 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#BahnschriftCondensed-Regular-d7"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-c2" transform="translate(40.234375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-d8" transform="translate(81.9375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-e" transform="translate(113.1875 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-277" transform="translate(155.125 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-27f" transform="translate(182.03125 0)"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 54.2225 282.24 
+L 54.2225 60.48 
+" style="fill: none; stroke: #114600; stroke-width: 1.1; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 54.2225 282.24 
+L 244.598971 282.24 
+" style="fill: none; stroke: #114600; stroke-width: 1.1; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 54.2225 272.16 
+L 129.192564 272.16 
+L 129.192564 238.56 
+L 54.2225 238.56 
+z
+" clip-path="url(#p449827ea72)" style="fill: #96df7f; stroke: #114600; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 54.2225 230.16 
+L 129.531795 230.16 
+L 129.531795 196.56 
+L 54.2225 196.56 
+z
+" clip-path="url(#p449827ea72)" style="fill: #96df7f; stroke: #114600; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 54.2225 188.16 
+L 171.935678 188.16 
+L 171.935678 154.56 
+L 54.2225 154.56 
+z
+" clip-path="url(#p449827ea72)" style="fill: #96df7f; stroke: #114600; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 54.2225 146.16 
+L 204.162628 146.16 
+L 204.162628 112.56 
+L 54.2225 112.56 
+z
+" clip-path="url(#p449827ea72)" style="fill: #96df7f; stroke: #114600; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 54.2225 104.16 
+L 210.268787 104.16 
+L 210.268787 70.56 
+L 54.2225 70.56 
+z
+" clip-path="url(#p449827ea72)" style="fill: #96df7f; stroke: #114600; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_13">
+    <!-- 2.21 -->
+    <g style="fill: #114600" transform="translate(131.906413 258.446426) scale(0.105 -0.105)">
+     <defs>
+      <path id="BahnschriftCondensed-Bold-278" d="M 241 0 
+L 241 709 
+L 1156 2303 
+Q 1366 2666 1462 2950 
+Q 1559 3234 1559 3444 
+L 1559 3503 
+Q 1559 3669 1496 3748 
+Q 1434 3828 1297 3828 
+Q 1144 3828 1073 3728 
+Q 1003 3628 1003 3416 
+L 1003 3253 
+L 216 3253 
+L 216 3416 
+Q 216 4009 480 4300 
+Q 744 4591 1281 4591 
+Q 1819 4591 2083 4320 
+Q 2347 4050 2347 3500 
+L 2347 3441 
+Q 2347 3191 2237 2864 
+Q 2128 2538 1906 2122 
+L 1184 763 
+L 2341 763 
+L 2341 0 
+L 241 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="BahnschriftCondensed-Bold-292" d="M 153 0 
+L 153 775 
+L 928 775 
+L 928 0 
+L 153 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="BahnschriftCondensed-Bold-277" d="M 1444 4544 
+L 1444 0 
+L 669 0 
+L 669 3659 
+L 91 3388 
+L 91 4225 
+L 656 4544 
+L 1444 4544 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#BahnschriftCondensed-Bold-278"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-292" transform="translate(40.046875 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-278" transform="translate(56.9375 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-277" transform="translate(96.984375 0)"/>
+    </g>
+   </g>
+   <g id="text_14">
+    <!-- 2.22 -->
+    <g style="fill: #114600" transform="translate(132.245644 216.446426) scale(0.105 -0.105)">
+     <use xlink:href="#BahnschriftCondensed-Bold-278"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-292" transform="translate(40.046875 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-278" transform="translate(56.9375 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-278" transform="translate(96.984375 0)"/>
+    </g>
+   </g>
+   <g id="text_15">
+    <!-- 3.47 -->
+    <g style="fill: #114600" transform="translate(174.649526 174.446426) scale(0.105 -0.105)">
+     <defs>
+      <path id="BahnschriftCondensed-Bold-279" d="M 1216 -47 
+Q 878 -47 636 75 
+Q 394 197 266 426 
+Q 138 656 138 981 
+L 138 1259 
+L 919 1259 
+L 919 997 
+Q 919 863 997 791 
+Q 1075 719 1216 719 
+Q 1350 719 1426 797 
+Q 1503 875 1503 1016 
+L 1503 1663 
+Q 1503 1819 1425 1901 
+Q 1347 1984 1209 1984 
+L 963 1984 
+L 963 2747 
+L 1209 2747 
+Q 1313 2747 1370 2822 
+Q 1428 2897 1428 3034 
+L 1428 3597 
+Q 1428 3706 1372 3765 
+Q 1316 3825 1216 3825 
+Q 1109 3825 1048 3764 
+Q 988 3703 988 3591 
+L 988 3281 
+L 209 3281 
+L 209 3591 
+Q 209 4069 478 4330 
+Q 747 4591 1228 4591 
+Q 1694 4591 1948 4330 
+Q 2203 4069 2203 3594 
+L 2203 2988 
+Q 2203 2813 2089 2652 
+Q 1975 2491 1769 2372 
+Q 2009 2294 2143 2119 
+Q 2278 1944 2278 1703 
+L 2278 1013 
+Q 2278 506 1998 229 
+Q 1719 -47 1216 -47 
+z
+" transform="scale(0.015625)"/>
+      <path id="BahnschriftCondensed-Bold-27a" d="M 216 697 
+L 216 1416 
+L 1153 4541 
+L 1966 4541 
+L 1069 1453 
+L 2644 1453 
+L 2644 697 
+L 216 697 
+z
+M 1641 -3 
+L 1641 2503 
+L 2391 2503 
+L 2391 -3 
+L 1641 -3 
+z
+" transform="scale(0.015625)"/>
+      <path id="BahnschriftCondensed-Bold-27d" d="M 2225 4544 
+L 2225 3972 
+L 1409 0 
+L 644 0 
+L 1438 3856 
+L 894 3856 
+L 894 3328 
+L 153 3328 
+L 153 4544 
+L 2225 4544 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#BahnschriftCondensed-Bold-279"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-292" transform="translate(39.703125 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-27a" transform="translate(56.59375 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-27d" transform="translate(99.8125 0)"/>
+    </g>
+   </g>
+   <g id="text_16">
+    <!-- 4.42 -->
+    <g style="fill: #114600" transform="translate(206.876477 132.446426) scale(0.105 -0.105)">
+     <use xlink:href="#BahnschriftCondensed-Bold-27a"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-292" transform="translate(43.21875 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-27a" transform="translate(60.109375 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-278" transform="translate(103.328125 0)"/>
+    </g>
+   </g>
+   <g id="text_17">
+    <!-- 4.60 -->
+    <g style="fill: #114600" transform="translate(212.982636 90.446426) scale(0.105 -0.105)">
+     <defs>
+      <path id="BahnschriftCondensed-Bold-27c" d="M 1234 -44 
+Q 734 -44 459 236 
+Q 184 516 184 1028 
+L 184 1622 
+Q 184 1981 257 2231 
+Q 331 2481 447 2766 
+L 1159 4544 
+L 1984 4544 
+L 1106 2278 
+L 859 2391 
+Q 1081 2700 1391 2700 
+Q 1816 2700 2052 2439 
+Q 2288 2178 2288 1700 
+L 2288 1031 
+Q 2288 522 2011 239 
+Q 1734 -44 1234 -44 
+z
+M 1234 703 
+Q 1375 703 1451 781 
+Q 1528 859 1528 1016 
+L 1528 1644 
+Q 1528 1791 1451 1870 
+Q 1375 1950 1234 1950 
+Q 1100 1950 1022 1869 
+Q 944 1788 944 1641 
+L 944 1016 
+Q 944 859 1022 781 
+Q 1100 703 1234 703 
+z
+" transform="scale(0.015625)"/>
+      <path id="BahnschriftCondensed-Bold-276" d="M 1328 -47 
+Q 828 -47 553 239 
+Q 278 525 278 1047 
+L 278 3497 
+Q 278 4019 553 4305 
+Q 828 4591 1328 4591 
+Q 1828 4591 2103 4305 
+Q 2378 4019 2378 3497 
+L 2378 1047 
+Q 2378 525 2103 239 
+Q 1828 -47 1328 -47 
+z
+M 1328 716 
+Q 1456 716 1529 803 
+Q 1603 891 1603 1047 
+L 1603 3497 
+Q 1603 3653 1529 3740 
+Q 1456 3828 1328 3828 
+Q 1203 3828 1128 3740 
+Q 1053 3653 1053 3497 
+L 1053 1047 
+Q 1053 891 1128 803 
+Q 1203 716 1328 716 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#BahnschriftCondensed-Bold-27a"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-292" transform="translate(43.21875 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-27c" transform="translate(60.109375 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-276" transform="translate(98.734375 0)"/>
+    </g>
+   </g>
+   <g id="text_18">
+    <!-- E. coli/Shigella cipro -->
+    <g style="fill: #114600" transform="translate(100.063157 52.48) scale(0.145 -0.145)">
+     <defs>
+      <path id="BahnschriftCondensed-Bold-1b" d="M 278 0 
+L 278 4544 
+L 1053 4544 
+L 1053 0 
+L 278 0 
+z
+M 622 0 
+L 622 756 
+L 2297 756 
+L 2297 0 
+L 622 0 
+z
+M 622 1881 
+L 622 2634 
+L 2141 2634 
+L 2141 1881 
+L 622 1881 
+z
+M 622 3788 
+L 622 4544 
+L 2297 4544 
+L 2297 3788 
+L 622 3788 
+z
+" transform="scale(0.015625)"/>
+      <path id="BahnschriftCondensed-Bold-1" transform="scale(0.015625)"/>
+      <path id="BahnschriftCondensed-Bold-90" d="M 1259 -47 
+Q 775 -47 508 187 
+Q 241 422 241 847 
+L 241 2359 
+Q 241 2806 508 3053 
+Q 775 3300 1259 3300 
+Q 1747 3300 2015 3051 
+Q 2284 2803 2284 2353 
+L 2284 2072 
+L 1522 2072 
+L 1522 2284 
+Q 1522 2438 1456 2522 
+Q 1391 2606 1269 2606 
+Q 1153 2606 1086 2525 
+Q 1019 2444 1019 2297 
+L 1019 909 
+Q 1019 784 1086 715 
+Q 1153 647 1269 647 
+Q 1391 647 1455 720 
+Q 1519 794 1519 928 
+L 1519 1125 
+L 2291 1116 
+L 2291 859 
+Q 2291 431 2020 192 
+Q 1750 -47 1259 -47 
+z
+" transform="scale(0.015625)"/>
+      <path id="BahnschriftCondensed-Bold-c8" d="M 1216 -47 
+Q 753 -47 497 186 
+Q 241 419 241 838 
+L 241 2431 
+Q 241 2847 497 3073 
+Q 753 3300 1216 3300 
+Q 1675 3300 1929 3073 
+Q 2184 2847 2184 2431 
+L 2184 828 
+Q 2184 413 1929 183 
+Q 1675 -47 1216 -47 
+z
+M 1216 650 
+Q 1313 650 1366 712 
+Q 1419 775 1419 894 
+L 1419 2372 
+Q 1419 2481 1366 2543 
+Q 1313 2606 1216 2606 
+Q 1119 2606 1062 2543 
+Q 1006 2481 1006 2372 
+L 1006 894 
+Q 1006 775 1062 712 
+Q 1119 650 1216 650 
+z
+" transform="scale(0.015625)"/>
+      <path id="BahnschriftCondensed-Bold-bc" d="M 1084 4544 
+L 1084 984 
+Q 1084 878 1139 820 
+Q 1194 763 1291 763 
+L 1388 763 
+L 1388 0 
+L 1103 0 
+Q 728 0 518 225 
+Q 309 450 309 859 
+L 309 4544 
+L 1084 4544 
+z
+" transform="scale(0.015625)"/>
+      <path id="BahnschriftCondensed-Bold-af" d="M 247 3775 
+L 247 4544 
+L 1022 4544 
+L 1022 3775 
+L 247 3775 
+z
+M 247 0 
+L 247 3244 
+L 1022 3244 
+L 1022 0 
+L 247 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="BahnschriftCondensed-Bold-298" d="M 1703 5081 
+L 744 -863 
+L 16 -863 
+L 978 5081 
+L 1703 5081 
+z
+" transform="scale(0.015625)"/>
+      <path id="BahnschriftCondensed-Bold-5d" d="M 1356 -47 
+Q 997 -47 742 86 
+Q 488 219 352 469 
+Q 216 719 216 1075 
+L 216 1319 
+L 988 1325 
+L 988 1081 
+Q 988 909 1084 811 
+Q 1181 713 1353 713 
+Q 1522 713 1614 809 
+Q 1706 906 1706 1075 
+L 1706 1472 
+Q 1706 1613 1623 1708 
+Q 1541 1803 1403 1879 
+Q 1266 1956 1106 2034 
+Q 953 2113 795 2209 
+Q 638 2306 508 2442 
+Q 378 2578 298 2775 
+Q 219 2972 219 3250 
+L 219 3484 
+Q 219 4009 514 4300 
+Q 809 4591 1347 4591 
+Q 1869 4591 2162 4297 
+Q 2456 4003 2456 3472 
+L 2456 3216 
+L 1684 3206 
+L 1684 3466 
+Q 1684 3641 1595 3739 
+Q 1506 3838 1347 3838 
+Q 1178 3838 1086 3748 
+Q 994 3659 994 3503 
+L 994 3200 
+Q 994 3041 1089 2939 
+Q 1184 2838 1336 2761 
+Q 1488 2684 1656 2594 
+Q 1803 2519 1948 2431 
+Q 2094 2344 2214 2219 
+Q 2334 2094 2407 1909 
+Q 2481 1725 2481 1453 
+L 2481 1075 
+Q 2481 544 2186 248 
+Q 1891 -47 1356 -47 
+z
+" transform="scale(0.015625)"/>
+      <path id="BahnschriftCondensed-Bold-ad" d="M 309 0 
+L 309 4544 
+L 1084 4544 
+L 1084 0 
+L 309 0 
+z
+M 1584 0 
+L 1584 2272 
+Q 1584 2428 1521 2508 
+Q 1459 2588 1334 2588 
+Q 1209 2588 1146 2508 
+Q 1084 2428 1084 2278 
+L 1031 2675 
+Q 1125 2981 1314 3140 
+Q 1503 3300 1725 3300 
+Q 2025 3300 2192 3089 
+Q 2359 2878 2359 2478 
+L 2359 0 
+L 1584 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="BahnschriftCondensed-Bold-a9" d="M 1244 -1319 
+Q 775 -1319 515 -1075 
+Q 256 -831 256 -388 
+L 256 -231 
+L 1028 -225 
+L 1028 -381 
+Q 1028 -484 1090 -542 
+Q 1153 -600 1266 -600 
+Q 1372 -600 1431 -544 
+Q 1491 -488 1491 -384 
+L 1491 3244 
+L 2266 3244 
+L 2266 -384 
+Q 2266 -831 1997 -1075 
+Q 1728 -1319 1244 -1319 
+z
+M 881 -53 
+Q 578 -53 409 178 
+Q 241 409 241 828 
+L 241 2419 
+Q 241 2838 409 3067 
+Q 578 3297 881 3297 
+Q 1094 3297 1272 3142 
+Q 1450 2988 1556 2709 
+L 1491 2303 
+Q 1491 2400 1461 2464 
+Q 1431 2528 1378 2562 
+Q 1325 2597 1247 2597 
+Q 1128 2597 1062 2519 
+Q 997 2441 997 2297 
+L 997 941 
+Q 997 803 1062 728 
+Q 1128 653 1247 653 
+Q 1325 653 1378 686 
+Q 1431 719 1461 784 
+Q 1491 850 1491 944 
+L 1534 509 
+Q 1453 247 1283 97 
+Q 1113 -53 881 -53 
+z
+" transform="scale(0.015625)"/>
+      <path id="BahnschriftCondensed-Bold-9b" d="M 1266 -47 
+Q 781 -47 511 214 
+Q 241 475 241 950 
+L 241 2244 
+Q 241 2750 505 3025 
+Q 769 3300 1241 3300 
+Q 1725 3300 1990 3031 
+Q 2256 2763 2256 2269 
+L 2256 1350 
+L 866 1350 
+L 866 1916 
+L 1506 1916 
+L 1506 2303 
+Q 1506 2447 1436 2528 
+Q 1366 2609 1241 2609 
+Q 1125 2609 1059 2523 
+Q 994 2438 994 2281 
+L 994 925 
+Q 994 791 1066 719 
+Q 1138 647 1266 647 
+Q 1388 647 1453 706 
+Q 1519 766 1519 875 
+L 1519 988 
+L 2266 981 
+L 2266 891 
+Q 2266 444 2003 198 
+Q 1741 -47 1266 -47 
+z
+" transform="scale(0.015625)"/>
+      <path id="BahnschriftCondensed-Bold-82" d="M 1566 0 
+L 1566 2328 
+Q 1566 2456 1497 2525 
+Q 1428 2594 1300 2594 
+Q 1191 2594 1130 2523 
+Q 1069 2453 1069 2325 
+L 328 2325 
+Q 328 2791 586 3045 
+Q 844 3300 1309 3300 
+Q 1778 3300 2039 3047 
+Q 2300 2794 2300 2328 
+L 2300 0 
+L 1566 0 
+z
+M 1006 -47 
+Q 644 -47 453 190 
+Q 263 428 263 881 
+Q 263 1403 539 1676 
+Q 816 1950 1334 1950 
+L 1575 1950 
+L 1619 1334 
+L 1375 1334 
+Q 1188 1334 1091 1218 
+Q 994 1103 994 881 
+Q 994 744 1055 670 
+Q 1116 597 1228 597 
+Q 1388 597 1477 686 
+Q 1566 775 1566 944 
+L 1619 672 
+Q 1616 441 1542 280 
+Q 1469 119 1334 36 
+Q 1200 -47 1006 -47 
+z
+" transform="scale(0.015625)"/>
+      <path id="BahnschriftCondensed-Bold-d5" d="M 309 -1319 
+L 309 3244 
+L 1084 3244 
+L 1084 -1319 
+L 309 -1319 
+z
+M 1672 -47 
+Q 1450 -47 1286 100 
+Q 1122 247 1041 509 
+L 1084 966 
+Q 1084 866 1114 795 
+Q 1144 725 1201 689 
+Q 1259 653 1338 653 
+Q 1453 653 1514 739 
+Q 1575 825 1575 978 
+L 1575 2291 
+Q 1575 2438 1514 2519 
+Q 1453 2600 1338 2600 
+Q 1259 2600 1201 2567 
+Q 1144 2534 1114 2468 
+Q 1084 2403 1084 2303 
+L 1019 2706 
+Q 1128 2988 1301 3144 
+Q 1475 3300 1684 3300 
+Q 1997 3300 2165 3067 
+Q 2334 2834 2334 2406 
+L 2334 866 
+Q 2334 431 2161 192 
+Q 1988 -47 1672 -47 
+z
+" transform="scale(0.015625)"/>
+      <path id="BahnschriftCondensed-Bold-d8" d="M 309 0 
+L 309 3244 
+L 1084 3244 
+L 1084 0 
+L 309 0 
+z
+M 1863 2481 
+Q 1828 2481 1778 2481 
+Q 1728 2481 1666 2481 
+Q 1391 2481 1237 2315 
+Q 1084 2150 1084 1866 
+L 1019 2678 
+Q 1156 2966 1376 3133 
+Q 1597 3300 1863 3300 
+Q 1863 3300 1863 3300 
+Q 1863 3300 1863 3300 
+L 1863 2481 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#BahnschriftCondensed-Bold-1b"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-292" transform="translate(37.796875 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-1" transform="translate(54.6875 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-90" transform="translate(74.8125 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-c8" transform="translate(112.515625 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-bc" transform="translate(150.40625 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-af" transform="translate(173.5 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-298" transform="translate(193.328125 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-5d" transform="translate(224.09375 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-ad" transform="translate(267.203125 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-af" transform="translate(308.90625 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-a9" transform="translate(328.734375 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-9b" transform="translate(368.96875 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-bc" transform="translate(408.125 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-bc" transform="translate(431.21875 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-82" transform="translate(453.828125 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-1" transform="translate(494.59375 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-90" transform="translate(514.71875 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-af" transform="translate(552.421875 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-d5" transform="translate(572.25 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-d8" transform="translate(612.484375 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-c8" transform="translate(642.765625 0)"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_10">
+    <path d="M 282.674265 282.24 
+L 473.050735 282.24 
+L 473.050735 60.48 
+L 282.674265 60.48 
+L 282.674265 282.24 
+z
+" style="fill: none"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_7">
+     <g id="line2d_18">
+      <path d="M 282.674265 282.24 
+L 282.674265 60.48 
+" clip-path="url(#p96cfc7108d)" style="fill: none; stroke: #96df7f; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_19"/>
+     <g id="text_19">
+      <!-- 0 -->
+      <g style="fill: #0b2e00" transform="translate(280.599265 293.679453) scale(0.1 -0.1)">
+       <use xlink:href="#BahnschriftCondensed-Regular-276"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_20">
+      <path d="M 326.692964 282.24 
+L 326.692964 60.48 
+" clip-path="url(#p96cfc7108d)" style="fill: none; stroke: #96df7f; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_21"/>
+     <g id="text_20">
+      <!-- 2 -->
+      <g style="fill: #0b2e00" transform="translate(324.69062 293.679453) scale(0.1 -0.1)">
+       <use xlink:href="#BahnschriftCondensed-Regular-278"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_22">
+      <path d="M 370.711662 282.24 
+L 370.711662 60.48 
+" clip-path="url(#p96cfc7108d)" style="fill: none; stroke: #96df7f; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_23"/>
+     <g id="text_21">
+      <!-- 4 -->
+      <g style="fill: #0b2e00" transform="translate(368.550725 293.679453) scale(0.1 -0.1)">
+       <use xlink:href="#BahnschriftCondensed-Regular-27a"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_24">
+      <path d="M 414.730361 282.24 
+L 414.730361 60.48 
+" clip-path="url(#p96cfc7108d)" style="fill: none; stroke: #96df7f; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_25"/>
+     <g id="text_22">
+      <!-- 6 -->
+      <g style="fill: #0b2e00" transform="translate(412.799111 293.679453) scale(0.1 -0.1)">
+       <defs>
+        <path id="BahnschriftCondensed-Regular-27c" d="M 1234 -47 
+Q 750 -47 484 240 
+Q 219 528 219 1053 
+L 219 1641 
+Q 219 1994 316 2237 
+Q 413 2481 528 2763 
+L 1266 4544 
+L 1906 4544 
+L 941 2278 
+L 791 2391 
+Q 1025 2700 1363 2700 
+Q 1788 2700 2020 2444 
+Q 2253 2188 2253 1719 
+L 2253 1066 
+Q 2253 538 1986 245 
+Q 1719 -47 1234 -47 
+z
+M 1234 531 
+Q 1438 531 1548 662 
+Q 1659 794 1659 1031 
+L 1659 1650 
+Q 1659 1881 1548 2004 
+Q 1438 2128 1234 2128 
+Q 1034 2128 923 2001 
+Q 813 1875 813 1647 
+L 813 1028 
+Q 813 791 923 661 
+Q 1034 531 1234 531 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#BahnschriftCondensed-Regular-27c"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_26">
+      <path d="M 458.74906 282.24 
+L 458.74906 60.48 
+" clip-path="url(#p96cfc7108d)" style="fill: none; stroke: #96df7f; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_27"/>
+     <g id="text_23">
+      <!-- 8 -->
+      <g style="fill: #0b2e00" transform="translate(456.693591 293.679453) scale(0.1 -0.1)">
+       <use xlink:href="#BahnschriftCondensed-Regular-27e"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_24">
+     <!-- Coefficient -->
+     <g style="fill: #0b2e00" transform="translate(356.533437 309.267344) scale(0.12 -0.12)">
+      <use xlink:href="#BahnschriftCondensed-Regular-10"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-c8" transform="translate(41.796875 0)"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-9b" transform="translate(79.6875 0)"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-a8" transform="translate(118.84375 0)"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-a8" transform="translate(144.1875 0)"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-af" transform="translate(171 0)"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-90" transform="translate(190.828125 0)"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-af" transform="translate(228.53125 0)"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-9b" transform="translate(248.359375 0)"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-c2" transform="translate(287.515625 0)"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-e3" transform="translate(329.21875 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_6">
+     <g id="line2d_28"/>
+     <g id="text_25">
+      <!-- blaCTX-M-55 -->
+      <g style="fill: #0b2e00" transform="translate(227.518015 260.123672) scale(0.12 -0.12)">
+       <defs>
+        <path id="BahnschriftCondensed-Regular-8e" d="M 1534 -47 
+Q 1306 -47 1136 98 
+Q 966 244 894 509 
+L 938 1013 
+Q 938 850 983 734 
+Q 1028 619 1112 558 
+Q 1197 497 1319 497 
+Q 1497 497 1598 636 
+Q 1700 775 1700 1025 
+L 1700 2244 
+Q 1700 2484 1598 2620 
+Q 1497 2756 1319 2756 
+Q 1197 2756 1112 2697 
+Q 1028 2638 983 2527 
+Q 938 2416 938 2256 
+L 872 2706 
+Q 975 2991 1161 3145 
+Q 1347 3300 1566 3300 
+Q 1916 3300 2105 3031 
+Q 2294 2763 2294 2269 
+L 2294 1003 
+Q 2294 503 2095 228 
+Q 1897 -47 1534 -47 
+z
+M 344 0 
+L 344 4544 
+L 938 4544 
+L 938 0 
+L 344 0 
+z
+" transform="scale(0.015625)"/>
+        <path id="BahnschriftCondensed-Regular-bc" d="M 938 4544 
+L 938 859 
+Q 938 719 998 641 
+Q 1059 563 1175 563 
+L 1353 563 
+L 1353 0 
+L 1103 0 
+Q 744 0 544 225 
+Q 344 450 344 859 
+L 344 4544 
+L 938 4544 
+z
+" transform="scale(0.015625)"/>
+        <path id="BahnschriftCondensed-Regular-82" d="M 1688 0 
+L 1688 2372 
+Q 1688 2569 1583 2676 
+Q 1478 2784 1291 2784 
+Q 1128 2784 1034 2676 
+Q 941 2569 941 2372 
+L 363 2372 
+Q 363 2816 609 3058 
+Q 856 3300 1306 3300 
+Q 1763 3300 2014 3058 
+Q 2266 2816 2266 2372 
+L 2266 0 
+L 1688 0 
+z
+M 1097 -47 
+Q 700 -47 498 179 
+Q 297 406 297 863 
+Q 297 1409 548 1679 
+Q 800 1950 1300 1950 
+L 1716 1950 
+L 1759 1419 
+L 1303 1419 
+Q 1084 1419 975 1280 
+Q 866 1141 866 863 
+Q 866 672 961 578 
+Q 1056 484 1247 484 
+Q 1469 484 1578 607 
+Q 1688 731 1688 978 
+L 1753 678 
+Q 1750 438 1676 275 
+Q 1603 113 1458 33 
+Q 1313 -47 1097 -47 
+z
+" transform="scale(0.015625)"/>
+        <path id="BahnschriftCondensed-Regular-64" d="M 806 0 
+L 806 4172 
+L 1400 4172 
+L 1400 0 
+L 806 0 
+z
+M 0 3981 
+L 0 4544 
+L 2206 4544 
+L 2206 3981 
+L 0 3981 
+z
+" transform="scale(0.015625)"/>
+        <path id="BahnschriftCondensed-Regular-78" d="M 1869 0 
+L 1128 1988 
+L 1028 2153 
+L 38 4544 
+L 675 4544 
+L 1331 2703 
+L 1438 2522 
+L 2506 0 
+L 1869 0 
+z
+M 0 0 
+L 1097 2597 
+L 1800 4544 
+L 2438 4544 
+L 1416 2078 
+L 638 0 
+L 0 0 
+z
+" transform="scale(0.015625)"/>
+        <path id="BahnschriftCondensed-Regular-2a3" d="M 344 1909 
+L 1944 1909 
+L 1944 1347 
+L 344 1347 
+L 344 1909 
+z
+" transform="scale(0.015625)"/>
+        <path id="BahnschriftCondensed-Regular-42" d="M 1775 1691 
+L 2716 4544 
+L 3238 4544 
+L 3238 0 
+L 2694 0 
+L 2694 3441 
+L 2747 3241 
+L 1966 744 
+L 1584 744 
+L 806 3178 
+L 878 3441 
+L 878 0 
+L 313 0 
+L 313 4544 
+L 856 4544 
+L 1775 1691 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#BahnschriftCondensed-Regular-8e"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-bc" transform="translate(40.234375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-82" transform="translate(62.84375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-10" transform="translate(103.609375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-64" transform="translate(145.40625 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-78" transform="translate(182.8125 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-2a3" transform="translate(221.96875 9.078125)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-42" transform="translate(257.71875 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-2a3" transform="translate(313.1875 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-27b" transform="translate(348.9375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-27b" transform="translate(389.703125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_29"/>
+     <g id="text_26">
+      <!-- blaCTX-M-27 -->
+      <g style="fill: #0b2e00" transform="translate(227.919265 218.123672) scale(0.12 -0.12)">
+       <use xlink:href="#BahnschriftCondensed-Regular-8e"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-bc" transform="translate(40.234375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-82" transform="translate(62.84375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-10" transform="translate(103.609375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-64" transform="translate(145.40625 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-78" transform="translate(182.8125 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-2a3" transform="translate(221.96875 9.078125)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-42" transform="translate(257.71875 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-2a3" transform="translate(313.1875 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-278" transform="translate(348.9375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-27d" transform="translate(388.984375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_30"/>
+     <g id="text_27">
+      <!-- blaCMY -->
+      <g style="fill: #0b2e00" transform="translate(250.73239 176.123672) scale(0.12 -0.12)">
+       <defs>
+        <path id="BahnschriftCondensed-Regular-79" d="M 2313 4544 
+L 1438 1900 
+L 1438 0 
+L 844 0 
+L 844 1900 
+L -63 4544 
+L 541 4544 
+L 1141 2588 
+L 1709 4544 
+L 2313 4544 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#BahnschriftCondensed-Regular-8e"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-bc" transform="translate(40.234375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-82" transform="translate(62.84375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-10" transform="translate(103.609375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-42" transform="translate(144.4375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-79" transform="translate(201.859375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_31"/>
+     <g id="text_28">
+      <!-- blaCTX-M-1 -->
+      <g style="fill: #0b2e00" transform="translate(234.249265 134.123672) scale(0.12 -0.12)">
+       <use xlink:href="#BahnschriftCondensed-Regular-8e"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-bc" transform="translate(40.234375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-82" transform="translate(62.84375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-10" transform="translate(103.609375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-64" transform="translate(145.40625 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-78" transform="translate(182.8125 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-2a3" transform="translate(221.96875 9.078125)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-42" transform="translate(257.71875 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-2a3" transform="translate(313.1875 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-277" transform="translate(347.46875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_32"/>
+     <g id="text_29">
+      <!-- blaCMY-2 -->
+      <g style="fill: #0b2e00" transform="translate(241.813015 92.123672) scale(0.12 -0.12)">
+       <use xlink:href="#BahnschriftCondensed-Regular-8e"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-bc" transform="translate(40.234375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-82" transform="translate(62.84375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-10" transform="translate(103.609375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-42" transform="translate(144.4375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-79" transform="translate(201.859375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-2a3" transform="translate(235.546875 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-278" transform="translate(271.296875 0)"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="patch_11">
+    <path d="M 282.674265 282.24 
+L 282.674265 60.48 
+" style="fill: none; stroke: #114600; stroke-width: 1.1; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 282.674265 282.24 
+L 473.050735 282.24 
+" style="fill: none; stroke: #114600; stroke-width: 1.1; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 282.674265 272.16 
+L 383.256992 272.16 
+L 383.256992 238.56 
+L 282.674265 238.56 
+z
+" clip-path="url(#p96cfc7108d)" style="fill: #96df7f; stroke: #114600; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 282.674265 230.16 
+L 390.960264 230.16 
+L 390.960264 196.56 
+L 282.674265 196.56 
+z
+" clip-path="url(#p96cfc7108d)" style="fill: #96df7f; stroke: #114600; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 282.674265 188.16 
+L 397.563069 188.16 
+L 397.563069 154.56 
+L 282.674265 154.56 
+z
+" clip-path="url(#p96cfc7108d)" style="fill: #96df7f; stroke: #114600; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 282.674265 146.16 
+L 407.907463 146.16 
+L 407.907463 112.56 
+L 282.674265 112.56 
+z
+" clip-path="url(#p96cfc7108d)" style="fill: #96df7f; stroke: #114600; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 282.674265 104.16 
+L 438.720552 104.16 
+L 438.720552 70.56 
+L 282.674265 70.56 
+z
+" clip-path="url(#p96cfc7108d)" style="fill: #96df7f; stroke: #114600; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_30">
+    <!-- 4.57 -->
+    <g style="fill: #114600" transform="translate(385.017739 258.446426) scale(0.105 -0.105)">
+     <defs>
+      <path id="BahnschriftCondensed-Bold-27b" d="M 1300 -47 
+Q 816 -47 547 215 
+Q 278 478 278 956 
+L 278 1166 
+L 1053 1166 
+L 1053 956 
+Q 1053 844 1118 781 
+Q 1184 719 1300 719 
+Q 1419 719 1487 784 
+Q 1556 850 1556 966 
+L 1556 2016 
+Q 1556 2122 1500 2180 
+Q 1444 2238 1341 2238 
+Q 1244 2238 1189 2186 
+Q 1134 2134 1138 2038 
+L 378 2038 
+L 378 4544 
+L 2294 4544 
+L 2294 3781 
+L 1153 3781 
+L 1153 2834 
+Q 1253 2919 1367 2962 
+Q 1481 3006 1597 3006 
+Q 1947 3006 2139 2747 
+Q 2331 2488 2331 2016 
+L 2331 966 
+Q 2331 484 2061 218 
+Q 1791 -47 1300 -47 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#BahnschriftCondensed-Bold-27a"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-292" transform="translate(43.21875 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-27b" transform="translate(60.109375 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-27d" transform="translate(100.875 0)"/>
+    </g>
+   </g>
+   <g id="text_31">
+    <!-- 4.92 -->
+    <g style="fill: #114600" transform="translate(392.721012 216.446426) scale(0.105 -0.105)">
+     <defs>
+      <path id="BahnschriftCondensed-Bold-27f" d="M 544 0 
+L 1366 2266 
+L 1613 2153 
+Q 1506 2006 1364 1925 
+Q 1222 1844 1072 1844 
+Q 650 1844 417 2105 
+Q 184 2366 184 2844 
+L 184 3513 
+Q 184 4025 461 4306 
+Q 738 4588 1238 4588 
+Q 1738 4588 2013 4309 
+Q 2288 4031 2288 3519 
+L 2288 2922 
+Q 2288 2563 2203 2302 
+Q 2119 2041 2009 1744 
+L 1369 0 
+L 544 0 
+z
+M 1238 2588 
+Q 1375 2588 1451 2670 
+Q 1528 2753 1528 2897 
+L 1528 3538 
+Q 1528 3694 1451 3767 
+Q 1375 3841 1238 3841 
+Q 1100 3841 1022 3767 
+Q 944 3694 944 3538 
+L 944 2894 
+Q 944 2750 1022 2669 
+Q 1100 2588 1238 2588 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#BahnschriftCondensed-Bold-27a"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-292" transform="translate(43.21875 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-27f" transform="translate(60.109375 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-278" transform="translate(98.734375 0)"/>
+    </g>
+   </g>
+   <g id="text_32">
+    <!-- 5.22 -->
+    <g style="fill: #114600" transform="translate(399.323817 174.446426) scale(0.105 -0.105)">
+     <use xlink:href="#BahnschriftCondensed-Bold-27b"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-292" transform="translate(40.765625 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-278" transform="translate(57.65625 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-278" transform="translate(97.703125 0)"/>
+    </g>
+   </g>
+   <g id="text_33">
+    <!-- 5.69 -->
+    <g style="fill: #114600" transform="translate(409.668211 132.446426) scale(0.105 -0.105)">
+     <use xlink:href="#BahnschriftCondensed-Bold-27b"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-292" transform="translate(40.765625 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-27c" transform="translate(57.65625 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-27f" transform="translate(96.28125 0)"/>
+    </g>
+   </g>
+   <g id="text_34">
+    <!-- 7.09 -->
+    <g style="fill: #114600" transform="translate(440.4813 90.446426) scale(0.105 -0.105)">
+     <use xlink:href="#BahnschriftCondensed-Bold-27d"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-292" transform="translate(38.140625 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-276" transform="translate(52.109375 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-27f" transform="translate(93.609375 0)"/>
+    </g>
+   </g>
+   <g id="text_35">
+    <!-- E. coli/Shigella cef -->
+    <g style="fill: #114600" transform="translate(333.135664 52.48) scale(0.145 -0.145)">
+     <defs>
+      <path id="BahnschriftCondensed-Bold-a8" d="M 353 0 
+L 353 3684 
+Q 353 4113 554 4328 
+Q 756 4544 1197 4544 
+L 1625 4544 
+L 1625 3819 
+L 1319 3819 
+Q 1216 3819 1170 3751 
+Q 1125 3684 1125 3600 
+L 1125 0 
+L 353 0 
+z
+M 59 2588 
+L 59 3244 
+L 1625 3244 
+L 1625 2588 
+L 59 2588 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#BahnschriftCondensed-Bold-1b"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-292" transform="translate(37.796875 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-1" transform="translate(54.6875 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-90" transform="translate(74.8125 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-c8" transform="translate(112.515625 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-bc" transform="translate(150.40625 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-af" transform="translate(173.5 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-298" transform="translate(193.328125 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-5d" transform="translate(224.09375 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-ad" transform="translate(267.203125 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-af" transform="translate(308.90625 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-a9" transform="translate(328.734375 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-9b" transform="translate(368.96875 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-bc" transform="translate(408.125 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-bc" transform="translate(431.21875 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-82" transform="translate(453.828125 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-1" transform="translate(494.59375 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-90" transform="translate(514.71875 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-9b" transform="translate(552.421875 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-a8" transform="translate(591.578125 0)"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_18">
+    <path d="M 511.126029 282.24 
+L 701.5025 282.24 
+L 701.5025 60.48 
+L 511.126029 60.48 
+L 511.126029 282.24 
+z
+" style="fill: none"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_12">
+     <g id="line2d_33">
+      <path d="M 511.126029 282.24 
+L 511.126029 60.48 
+" clip-path="url(#pd2c4bfcec4)" style="fill: none; stroke: #96df7f; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_34"/>
+     <g id="text_36">
+      <!-- 0 -->
+      <g style="fill: #0b2e00" transform="translate(509.051029 293.679453) scale(0.1 -0.1)">
+       <use xlink:href="#BahnschriftCondensed-Regular-276"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_35">
+      <path d="M 554.714378 282.24 
+L 554.714378 60.48 
+" clip-path="url(#pd2c4bfcec4)" style="fill: none; stroke: #96df7f; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_36"/>
+     <g id="text_37">
+      <!-- 2 -->
+      <g style="fill: #0b2e00" transform="translate(552.712034 293.679453) scale(0.1 -0.1)">
+       <use xlink:href="#BahnschriftCondensed-Regular-278"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_37">
+      <path d="M 598.302726 282.24 
+L 598.302726 60.48 
+" clip-path="url(#pd2c4bfcec4)" style="fill: none; stroke: #96df7f; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_38"/>
+     <g id="text_38">
+      <!-- 4 -->
+      <g style="fill: #0b2e00" transform="translate(596.141789 293.679453) scale(0.1 -0.1)">
+       <use xlink:href="#BahnschriftCondensed-Regular-27a"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_39">
+      <path d="M 641.891075 282.24 
+L 641.891075 60.48 
+" clip-path="url(#pd2c4bfcec4)" style="fill: none; stroke: #96df7f; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_40"/>
+     <g id="text_39">
+      <!-- 6 -->
+      <g style="fill: #0b2e00" transform="translate(639.959825 293.679453) scale(0.1 -0.1)">
+       <use xlink:href="#BahnschriftCondensed-Regular-27c"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_41">
+      <path d="M 685.479423 282.24 
+L 685.479423 60.48 
+" clip-path="url(#pd2c4bfcec4)" style="fill: none; stroke: #96df7f; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_42"/>
+     <g id="text_40">
+      <!-- 8 -->
+      <g style="fill: #0b2e00" transform="translate(683.423954 293.679453) scale(0.1 -0.1)">
+       <use xlink:href="#BahnschriftCondensed-Regular-27e"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_41">
+     <!-- Coefficient -->
+     <g style="fill: #0b2e00" transform="translate(584.985202 309.267344) scale(0.12 -0.12)">
+      <use xlink:href="#BahnschriftCondensed-Regular-10"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-c8" transform="translate(41.796875 0)"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-9b" transform="translate(79.6875 0)"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-a8" transform="translate(118.84375 0)"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-a8" transform="translate(144.1875 0)"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-af" transform="translate(171 0)"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-90" transform="translate(190.828125 0)"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-af" transform="translate(228.53125 0)"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-9b" transform="translate(248.359375 0)"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-c2" transform="translate(287.515625 0)"/>
+      <use xlink:href="#BahnschriftCondensed-Regular-e3" transform="translate(329.21875 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_11">
+     <g id="line2d_43"/>
+     <g id="text_42">
+      <!-- floR2 -->
+      <g style="fill: #0b2e00" transform="translate(487.040404 260.123672) scale(0.12 -0.12)">
+       <defs>
+        <path id="BahnschriftCondensed-Regular-59" d="M 591 1922 
+L 591 2484 
+L 1428 2484 
+Q 1669 2484 1801 2617 
+Q 1934 2750 1934 2988 
+L 1934 3450 
+Q 1934 3703 1801 3843 
+Q 1669 3984 1428 3984 
+L 591 3984 
+L 591 4547 
+L 1375 4547 
+Q 1741 4547 1998 4426 
+Q 2256 4306 2392 4075 
+Q 2528 3844 2528 3516 
+L 2528 2984 
+Q 2528 2647 2392 2409 
+Q 2256 2172 1998 2047 
+Q 1741 1922 1375 1922 
+L 591 1922 
+z
+M 313 0 
+L 313 4547 
+L 906 4547 
+L 906 0 
+L 313 0 
+z
+M 2006 0 
+L 1372 2063 
+L 1931 2206 
+L 2656 0 
+L 2006 0 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#BahnschriftCondensed-Regular-a8"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-bc" transform="translate(25.34375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-c8" transform="translate(48.4375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-59" transform="translate(86.328125 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-278" transform="translate(131.5 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_44"/>
+     <g id="text_43">
+      <!-- gyrA_S83Y -->
+      <g style="fill: #0b2e00" transform="translate(466.441654 218.123672) scale(0.12 -0.12)">
+       <use xlink:href="#BahnschriftCondensed-Regular-a9"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-f6" transform="translate(38.765625 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-d8" transform="translate(76.3125 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-2" transform="translate(107.5625 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-299" transform="translate(151.796875 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-5d" transform="translate(184.125 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-27e" transform="translate(227.234375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-279" transform="translate(268.34375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-79" transform="translate(308.046875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_45"/>
+     <g id="text_44">
+      <!-- gyrA_S83F -->
+      <g style="fill: #0b2e00" transform="translate(466.237279 176.123672) scale(0.12 -0.12)">
+       <defs>
+        <path id="BahnschriftCondensed-Regular-28" d="M 313 0 
+L 313 4544 
+L 906 4544 
+L 906 0 
+L 313 0 
+z
+M 625 1934 
+L 625 2497 
+L 2109 2497 
+L 2109 1934 
+L 625 1934 
+z
+M 625 3981 
+L 625 4544 
+L 2266 4544 
+L 2266 3981 
+L 625 3981 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#BahnschriftCondensed-Regular-a9"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-f6" transform="translate(38.765625 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-d8" transform="translate(76.3125 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-2" transform="translate(107.5625 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-299" transform="translate(151.796875 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-5d" transform="translate(184.125 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-27e" transform="translate(227.234375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-279" transform="translate(268.34375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-28" transform="translate(308.046875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_46"/>
+     <g id="text_45">
+      <!-- qnrB19 -->
+      <g style="fill: #0b2e00" transform="translate(481.147279 134.123672) scale(0.12 -0.12)">
+       <use xlink:href="#BahnschriftCondensed-Regular-d7"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-c2" transform="translate(40.234375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-d8" transform="translate(81.9375 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-e" transform="translate(113.1875 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-277" transform="translate(155.125 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-27f" transform="translate(182.03125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_47"/>
+     <g id="text_46">
+      <!-- gyrA_D87Y -->
+      <g style="fill: #0b2e00" transform="translate(466.621654 92.123672) scale(0.12 -0.12)">
+       <use xlink:href="#BahnschriftCondensed-Regular-a9"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-f6" transform="translate(38.765625 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-d8" transform="translate(76.3125 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-2" transform="translate(107.5625 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-299" transform="translate(151.796875 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-15" transform="translate(184.125 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-27e" transform="translate(227.296875 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-27d" transform="translate(268.40625 0)"/>
+       <use xlink:href="#BahnschriftCondensed-Regular-79" transform="translate(306.546875 0)"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="patch_19">
+    <path d="M 511.126029 282.24 
+L 511.126029 60.48 
+" style="fill: none; stroke: #114600; stroke-width: 1.1; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 511.126029 282.24 
+L 701.5025 282.24 
+" style="fill: none; stroke: #114600; stroke-width: 1.1; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 511.126029 272.16 
+L 572.367659 272.16 
+L 572.367659 238.56 
+L 511.126029 238.56 
+z
+" clip-path="url(#pd2c4bfcec4)" style="fill: #96df7f; stroke: #114600; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 511.126029 230.16 
+L 590.892707 230.16 
+L 590.892707 196.56 
+L 511.126029 196.56 
+z
+" clip-path="url(#pd2c4bfcec4)" style="fill: #96df7f; stroke: #114600; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 511.126029 188.16 
+L 616.173949 188.16 
+L 616.173949 154.56 
+L 511.126029 154.56 
+z
+" clip-path="url(#pd2c4bfcec4)" style="fill: #96df7f; stroke: #114600; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 511.126029 146.16 
+L 648.86521 146.16 
+L 648.86521 112.56 
+L 511.126029 112.56 
+z
+" clip-path="url(#pd2c4bfcec4)" style="fill: #96df7f; stroke: #114600; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 511.126029 104.16 
+L 667.172317 104.16 
+L 667.172317 70.56 
+L 511.126029 70.56 
+z
+" clip-path="url(#pd2c4bfcec4)" style="fill: #96df7f; stroke: #114600; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_47">
+    <!-- 2.81 -->
+    <g style="fill: #114600" transform="translate(574.111193 258.446426) scale(0.105 -0.105)">
+     <defs>
+      <path id="BahnschriftCondensed-Bold-27e" d="M 1316 -47 
+Q 984 -47 748 70 
+Q 513 188 388 411 
+Q 263 634 263 950 
+L 263 1669 
+Q 263 1916 405 2112 
+Q 547 2309 803 2419 
+Q 569 2509 437 2668 
+Q 306 2828 306 3025 
+L 306 3663 
+Q 306 4106 573 4348 
+Q 841 4591 1316 4591 
+Q 1797 4591 2061 4348 
+Q 2325 4106 2325 3663 
+L 2325 3025 
+Q 2325 2825 2192 2667 
+Q 2059 2509 1819 2419 
+Q 2081 2309 2225 2112 
+Q 2369 1916 2369 1669 
+L 2369 950 
+Q 2369 634 2244 411 
+Q 2119 188 1884 70 
+Q 1650 -47 1316 -47 
+z
+M 1316 700 
+Q 1456 700 1534 772 
+Q 1613 844 1613 969 
+L 1613 1728 
+Q 1613 1863 1534 1938 
+Q 1456 2013 1316 2013 
+Q 1178 2013 1100 1938 
+Q 1022 1863 1022 1725 
+L 1022 963 
+Q 1022 838 1101 769 
+Q 1181 700 1316 700 
+z
+M 1316 2750 
+Q 1444 2750 1514 2833 
+Q 1584 2916 1584 3059 
+L 1584 3578 
+Q 1584 3709 1514 3784 
+Q 1444 3859 1316 3859 
+Q 1191 3859 1119 3784 
+Q 1047 3709 1047 3575 
+L 1047 3053 
+Q 1047 2909 1119 2829 
+Q 1191 2750 1316 2750 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#BahnschriftCondensed-Bold-278"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-292" transform="translate(40.046875 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-27e" transform="translate(56.9375 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-277" transform="translate(98.046875 0)"/>
+    </g>
+   </g>
+   <g id="text_48">
+    <!-- 3.66 -->
+    <g style="fill: #114600" transform="translate(592.636241 216.446426) scale(0.105 -0.105)">
+     <use xlink:href="#BahnschriftCondensed-Bold-279"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-292" transform="translate(39.703125 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-27c" transform="translate(56.59375 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-27c" transform="translate(95.21875 0)"/>
+    </g>
+   </g>
+   <g id="text_49">
+    <!-- 4.82 -->
+    <g style="fill: #114600" transform="translate(617.917483 174.446426) scale(0.105 -0.105)">
+     <use xlink:href="#BahnschriftCondensed-Bold-27a"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-292" transform="translate(43.21875 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-27e" transform="translate(60.109375 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-278" transform="translate(101.21875 0)"/>
+    </g>
+   </g>
+   <g id="text_50">
+    <!-- 6.32 -->
+    <g style="fill: #114600" transform="translate(650.608744 132.446426) scale(0.105 -0.105)">
+     <use xlink:href="#BahnschriftCondensed-Bold-27c"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-292" transform="translate(38.625 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-279" transform="translate(55.515625 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-278" transform="translate(95.21875 0)"/>
+    </g>
+   </g>
+   <g id="text_51">
+    <!-- 7.16 -->
+    <g style="fill: #114600" transform="translate(668.915851 90.446426) scale(0.105 -0.105)">
+     <use xlink:href="#BahnschriftCondensed-Bold-27d"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-292" transform="translate(38.140625 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-277" transform="translate(55.03125 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-27c" transform="translate(81.9375 0)"/>
+    </g>
+   </g>
+   <g id="text_52">
+    <!-- S. enterica cipro -->
+    <g style="fill: #114600" transform="translate(567.229968 52.48) scale(0.145 -0.145)">
+     <defs>
+      <path id="BahnschriftCondensed-Bold-c2" d="M 309 0 
+L 309 3244 
+L 1091 3244 
+L 1091 0 
+L 309 0 
+z
+M 1584 0 
+L 1584 2291 
+Q 1584 2444 1521 2523 
+Q 1459 2603 1334 2603 
+Q 1209 2603 1150 2525 
+Q 1091 2447 1091 2294 
+L 1025 2678 
+Q 1125 2984 1312 3142 
+Q 1500 3300 1725 3300 
+Q 2025 3300 2192 3084 
+Q 2359 2869 2359 2478 
+L 2359 0 
+L 1584 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="BahnschriftCondensed-Bold-e3" d="M 1188 -16 
+Q 747 -16 544 206 
+Q 341 428 341 844 
+L 341 4188 
+L 1113 4188 
+L 1113 969 
+Q 1113 863 1164 805 
+Q 1216 747 1306 747 
+L 1528 747 
+L 1528 -16 
+L 1188 -16 
+z
+M 59 2534 
+L 59 3244 
+L 1528 3244 
+L 1528 2534 
+L 59 2534 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#BahnschriftCondensed-Bold-5d"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-292" transform="translate(40.1875 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-1" transform="translate(57.078125 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-9b" transform="translate(77.203125 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-c2" transform="translate(116.359375 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-e3" transform="translate(158.0625 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-9b" transform="translate(184.328125 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-d8" transform="translate(223.484375 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-af" transform="translate(254.734375 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-90" transform="translate(274.5625 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-82" transform="translate(312.265625 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-1" transform="translate(353.03125 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-90" transform="translate(373.15625 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-af" transform="translate(410.859375 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-d5" transform="translate(430.6875 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-d8" transform="translate(470.921875 0)"/>
+     <use xlink:href="#BahnschriftCondensed-Bold-c8" transform="translate(501.203125 0)"/>
+    </g>
+   </g>
+  </g>
+  <g id="text_53">
+   <!-- Top resistance markers learned by logistic regression -->
+   <g style="fill: #114600" transform="translate(189.533437 24.518906) scale(0.2 -0.2)">
+    <defs>
+     <path id="BahnschriftCondensed-Bold-64" d="M 716 0 
+L 716 4163 
+L 1491 4163 
+L 1491 0 
+L 716 0 
+z
+M -34 3800 
+L -34 4544 
+L 2241 4544 
+L 2241 3800 
+L -34 3800 
+z
+" transform="scale(0.015625)"/>
+     <path id="BahnschriftCondensed-Bold-dc" d="M 1163 -47 
+Q 709 -47 429 226 
+Q 150 500 147 944 
+L 147 997 
+L 866 1003 
+L 866 953 
+Q 866 819 948 733 
+Q 1031 647 1163 647 
+Q 1294 647 1373 726 
+Q 1453 806 1453 931 
+Q 1453 1059 1373 1134 
+Q 1294 1209 1166 1264 
+Q 1038 1319 891 1378 
+Q 766 1431 641 1503 
+Q 516 1575 412 1684 
+Q 309 1794 248 1951 
+Q 188 2109 188 2334 
+Q 188 2769 450 3034 
+Q 713 3300 1134 3300 
+Q 1563 3300 1825 3040 
+Q 2088 2781 2091 2353 
+L 2091 2297 
+L 1369 2288 
+L 1369 2353 
+Q 1369 2463 1306 2534 
+Q 1244 2606 1138 2606 
+Q 1038 2606 975 2531 
+Q 913 2456 913 2338 
+Q 913 2209 984 2131 
+Q 1056 2053 1170 2003 
+Q 1284 1953 1416 1906 
+Q 1550 1859 1684 1796 
+Q 1819 1734 1931 1631 
+Q 2044 1528 2111 1359 
+Q 2178 1191 2178 931 
+Q 2178 491 1898 222 
+Q 1619 -47 1163 -47 
+z
+" transform="scale(0.015625)"/>
+     <path id="BahnschriftCondensed-Bold-c1" d="M 2919 0 
+L 2919 2291 
+Q 2919 2444 2855 2523 
+Q 2791 2603 2663 2603 
+Q 2531 2603 2464 2525 
+Q 2397 2447 2397 2294 
+L 2341 2709 
+Q 2450 3003 2640 3151 
+Q 2831 3300 3063 3300 
+Q 3366 3300 3534 3084 
+Q 3703 2869 3703 2478 
+L 3703 0 
+L 2919 0 
+z
+M 309 0 
+L 309 3244 
+L 1094 3244 
+L 1094 0 
+L 309 0 
+z
+M 1616 0 
+L 1616 2291 
+Q 1616 2444 1548 2523 
+Q 1481 2603 1350 2603 
+Q 1225 2603 1159 2525 
+Q 1094 2447 1094 2294 
+L 1028 2697 
+Q 1134 2994 1325 3147 
+Q 1516 3300 1750 3300 
+Q 2059 3300 2228 3104 
+Q 2397 2909 2397 2544 
+L 2397 0 
+L 1616 0 
+z
+" transform="scale(0.015625)"/>
+     <path id="BahnschriftCondensed-Bold-b9" d="M 844 353 
+L 813 1425 
+L 1788 3244 
+L 2572 3244 
+L 844 353 
+z
+M 309 0 
+L 309 4544 
+L 1075 4544 
+L 1075 0 
+L 309 0 
+z
+M 1881 0 
+L 1241 1631 
+L 1722 2147 
+L 2700 0 
+L 1881 0 
+z
+" transform="scale(0.015625)"/>
+     <path id="BahnschriftCondensed-Bold-95" d="M 1491 0 
+L 1491 4544 
+L 2266 4544 
+L 2266 0 
+L 1491 0 
+z
+M 878 -53 
+Q 575 -53 408 178 
+Q 241 409 241 828 
+L 241 2419 
+Q 241 2838 409 3067 
+Q 578 3297 878 3297 
+Q 1091 3297 1270 3142 
+Q 1450 2988 1556 2709 
+L 1491 2303 
+Q 1491 2400 1461 2464 
+Q 1431 2528 1378 2562 
+Q 1325 2597 1247 2597 
+Q 1128 2597 1062 2519 
+Q 997 2441 997 2297 
+L 997 941 
+Q 997 803 1062 728 
+Q 1128 653 1247 653 
+Q 1325 653 1378 686 
+Q 1431 719 1461 784 
+Q 1491 850 1491 944 
+L 1534 509 
+Q 1453 247 1281 97 
+Q 1109 -53 878 -53 
+z
+" transform="scale(0.015625)"/>
+     <path id="BahnschriftCondensed-Bold-8e" d="M 1669 -47 
+Q 1450 -47 1286 100 
+Q 1122 247 1041 509 
+L 1084 966 
+Q 1084 866 1114 795 
+Q 1144 725 1200 689 
+Q 1256 653 1334 653 
+Q 1450 653 1512 739 
+Q 1575 825 1575 978 
+L 1575 2291 
+Q 1575 2438 1512 2519 
+Q 1450 2600 1334 2600 
+Q 1256 2600 1200 2567 
+Q 1144 2534 1114 2468 
+Q 1084 2403 1084 2303 
+L 1019 2706 
+Q 1128 2988 1300 3144 
+Q 1472 3300 1681 3300 
+Q 1994 3300 2164 3067 
+Q 2334 2834 2334 2406 
+L 2334 866 
+Q 2334 431 2159 192 
+Q 1984 -47 1669 -47 
+z
+M 309 0 
+L 309 4544 
+L 1084 4544 
+L 1084 0 
+L 309 0 
+z
+" transform="scale(0.015625)"/>
+     <path id="BahnschriftCondensed-Bold-f6" d="M 1644 3244 
+L 2375 3244 
+L 1503 -759 
+Q 1438 -1059 1208 -1206 
+Q 978 -1353 588 -1353 
+L 341 -1353 
+L 341 -584 
+L 603 -584 
+Q 753 -584 836 -529 
+Q 919 -475 953 -291 
+L 1644 3244 
+z
+M 1063 -363 
+L 91 3244 
+L 822 3244 
+L 1438 428 
+L 1063 -363 
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#BahnschriftCondensed-Bold-64"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-c8" transform="translate(29.09375 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-d5" transform="translate(66.984375 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-1" transform="translate(107.21875 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-d8" transform="translate(127.34375 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-9b" transform="translate(157.625 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-dc" transform="translate(196.78125 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-af" transform="translate(232.8125 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-dc" transform="translate(252.640625 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-e3" transform="translate(288.671875 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-82" transform="translate(314.9375 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-c2" transform="translate(355.703125 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-90" transform="translate(397.40625 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-9b" transform="translate(435.109375 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-1" transform="translate(474.265625 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-c1" transform="translate(494.390625 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-82" transform="translate(557.09375 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-d8" transform="translate(597.859375 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-b9" transform="translate(629.109375 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-9b" transform="translate(669.296875 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-d8" transform="translate(708.453125 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-dc" transform="translate(739.703125 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-1" transform="translate(775.734375 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-bc" transform="translate(795.859375 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-9b" transform="translate(818.953125 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-82" transform="translate(858.109375 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-d8" transform="translate(898.875 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-c2" transform="translate(930.125 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-9b" transform="translate(971.828125 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-95" transform="translate(1010.984375 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-1" transform="translate(1051.21875 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-8e" transform="translate(1071.34375 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-f6" transform="translate(1109.625 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-1" transform="translate(1147.171875 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-bc" transform="translate(1167.296875 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-c8" transform="translate(1190.390625 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-a9" transform="translate(1228.28125 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-af" transform="translate(1268.515625 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-dc" transform="translate(1288.34375 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-e3" transform="translate(1324.375 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-af" transform="translate(1350.640625 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-90" transform="translate(1370.46875 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-1" transform="translate(1408.171875 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-d8" transform="translate(1428.296875 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-9b" transform="translate(1458.578125 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-a9" transform="translate(1497.734375 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-d8" transform="translate(1537.96875 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-9b" transform="translate(1568.25 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-dc" transform="translate(1607.40625 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-dc" transform="translate(1643.4375 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-af" transform="translate(1679.46875 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-c8" transform="translate(1699.296875 0)"/>
+    <use xlink:href="#BahnschriftCondensed-Bold-c2" transform="translate(1737.1875 0)"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p449827ea72">
+   <rect x="54.2225" y="60.48" width="190.376471" height="221.76"/>
+  </clipPath>
+  <clipPath id="p96cfc7108d">
+   <rect x="282.674265" y="60.48" width="190.376471" height="221.76"/>
+  </clipPath>
+  <clipPath id="pd2c4bfcec4">
+   <rect x="511.126029" y="60.48" width="190.376471" height="221.76"/>
+  </clipPath>
+ </defs>
+</svg>
